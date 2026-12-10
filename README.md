@@ -35,8 +35,8 @@ npm run check:design
 npm run build
 ```
 
-## Загрузка на хостинг (cPanel)
+## Публикация (GitHub Pages)
 
-1. Выполните `npm run build`. Появится папка `dist`.
-2. В cPanel откройте **File Manager** → папку `public_html`.
-3. Загрузите туда всё содержимое папки `dist` (не саму папку), включая скрытый файл `.htaccess`.
+Сайт публикуется сам: при каждом пуше в ветку `main` GitHub собирает его и выкладывает на GitHub Pages
+(файл `.github/workflows/deploy.yml`). Адрес сайта — `new.eseoads.com` — задаётся файлом `public/CNAME`;
+в DNS домена для него стоит CNAME-запись `new` → `alexeseo.github.io`.
