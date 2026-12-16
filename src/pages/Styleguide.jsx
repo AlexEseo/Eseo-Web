@@ -254,11 +254,12 @@ const demoFaq = [
 ]
 
 // Header and Footer share one chosen currency, as they will on the landing page.
+// The showcase shows the whole menu (all four links, "About" as the open page), even for pages that are not built yet.
 function HeaderFooterDemo() {
   const [currency, setCurrency] = useState(site.defaultCurrency)
   const text = { ...site.header, ...site.footer, logoAlt: site.brand.logoAlt }
   const [talkOpen, setTalkOpen] = useState(false)
-  const shared = { text, currencies: site.currencies, currency, onCurrencyChange: setCurrency, onCta: () => setTalkOpen(true) }
+  const shared = { text, nav: site.nav, current: '/about', currencies: site.currencies, currency, onCurrencyChange: setCurrency, onCta: () => setTalkOpen(true) }
   return (
     <div className="flex flex-col gap-6">
       <LetsTalk text={site.form} open={talkOpen} onOpenChange={setTalkOpen} />
@@ -690,7 +691,8 @@ export default function Styleguide() {
       <Section title="Header · Footer">
         <p className="text-body-14 text-gray-600">
           Широкий экран показывает версию для компьютера, узкий (телефон) — мобильную; вторая шапка — с открытым меню.
-          Валюта в шапке и подвале общая: смените в одном месте — поменяется в другом.
+          Валюта в шапке и подвале общая: смените в одном месте — поменяется в другом. Меню здесь показано целиком
+          (открыта страница About, её ссылка синяя); на сайте ссылка появляется только когда её страница готова.
         </p>
         <HeaderFooterDemo />
       </Section>
