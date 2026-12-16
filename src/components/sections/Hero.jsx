@@ -18,8 +18,13 @@ function Hero({ text, channels, onCta }) {
     <section data-slot="hero" className="relative isolate pt-12 md:pt-31">
       {/* Glass orbs (desktop): positions from the 1280 Figma frame. */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 mx-auto hidden h-full max-w-(--container-hero-frame) md:block">
-        <GlassOrb size="s" className="absolute animate-float" style={{ left: '32.97%', top: '17.0625rem' }} />
-        <GlassOrb size="l" className="absolute animate-float [animation-delay:var(--duration-float-offset)]" style={{ left: '60.55%', top: '20.6875rem' }} />
+        {/* Speed: the floating motion sits on a plain wrapper, so the browser does not rebuild the orb's heavy glass look on every frame. */}
+        <span className="absolute animate-float" style={{ left: '32.97%', top: '17.0625rem' }}>
+          <GlassOrb size="s" />
+        </span>
+        <span className="absolute animate-float [animation-delay:var(--duration-float-offset)]" style={{ left: '60.55%', top: '20.6875rem' }}>
+          <GlassOrb size="l" />
+        </span>
       </div>
 
       <RevealGroup className="relative z-10 mx-auto flex max-w-(--container-hero-copy) flex-col items-center gap-4 px-5 text-center md:gap-6">
