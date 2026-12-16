@@ -2,6 +2,17 @@
   "meta": {
     "title": "ESEO Marketing — growth you can account for"
   },
+  "routes": {
+    "about": "Planned pages that are not built yet. While \"live\" is false, buttons, cards and links that lead to the page are shown but do nothing. Set \"live\" to true when the page is published.",
+    "insights": {
+      "path": "/insights",
+      "live": false
+    },
+    "caseStudies": {
+      "path": "/case-studies",
+      "live": false
+    }
+  },
   "hero": {
     "label": "Enterprise acquisition · Europe & North America",
     "title": "Growth you can account for",
@@ -229,6 +240,41 @@
         "title": "Scale what earns it.",
         "description": "Review results with marketing and finance. Reallocate only when the evidence supports it.",
         "label": "Budget & performance governance"
+      }
+    ]
+  },
+  "caseResults": {
+    "label": "Case studies",
+    "title": "How the numbers\nwere earned.",
+    "description": "Three engagements, shown the way finance reads them: the question, the work and the result.",
+    "linkLabel": "Read the case",
+    "items": [
+      {
+        "slug": "fashion-retailer-eu",
+        "metric1Value": "+12%",
+        "metric1Label": "Leads",
+        "metric2Value": "+15%",
+        "metric2Label": "Organic traffic",
+        "title": "E-commerce · Fashion retailer, EU",
+        "description": "Margin-led feeds and creative tests."
+      },
+      {
+        "slug": "subscription-app-north-america",
+        "metric1Value": "+31%",
+        "metric1Label": "Leads",
+        "metric2Value": "+105%",
+        "metric2Label": "Organic traffic",
+        "title": "Subscription app · North America",
+        "description": "Retention signals and onboarding tests."
+      },
+      {
+        "slug": "healthcare-24-locations",
+        "metric1Value": "+33%",
+        "metric1Label": "Leads",
+        "metric2Value": "+176%",
+        "metric2Label": "Organic traffic",
+        "title": "Healthcare · 24 locations",
+        "description": "Local search, call tracking, location budgets."
       }
     ]
   },
@@ -510,6 +556,71 @@
       {
         "q": "Who owns the accounts and reporting?",
         "a": "You do. Ad accounts, tracking and dashboards sit in your organisation from day one, and we work inside them. If we part ways, everything stays with you."
+      }
+    ]
+  },
+  "insights": {
+    "title": "Our blog",
+    "description": "Short reads for marketing and finance leads.",
+    "readAll": "Read all",
+    "moreTitle": "More on the blog",
+    "previous": "Previous posts",
+    "next": "Next posts",
+    "goTo": "Go to slide",
+    "posts": [
+      {
+        "slug": "mer-vs-roas-board-deck",
+        "title": "MER vs ROAS: which number belongs in the board deck",
+        "excerpt": "Why blended efficiency tells finance more than channel-level return, and where it misleads.",
+        "date": "16 Dec 2026",
+        "author": "Daniel Reed",
+        "cover": "/images/blog/mer-vs-roas-board-deck.webp",
+        "coverAlt": "A presenter points at printed charts while colleagues listen around a meeting table"
+      },
+      {
+        "slug": "contribution-after-media-by-channel",
+        "title": "How to read contribution after media, channel by channel",
+        "excerpt": "A worked example of taking margin, returns and media cost into one view.",
+        "date": "16 Dec 2026",
+        "author": "Sofia Lindqvist",
+        "cover": "/images/blog/contribution-after-media-by-channel.webp",
+        "coverAlt": "Laptops, a clipboard and printed charts on a white desk, seen from above"
+      },
+      {
+        "slug": "six-week-growth-diagnostic",
+        "title": "What a six-week growth diagnostic actually covers",
+        "excerpt": "The audit steps, the evidence we ask for and what the readout contains.",
+        "date": "9 Dec 2026",
+        "author": "Daniel Reed",
+        "cover": "/images/blog/six-week-growth-diagnostic.webp",
+        "coverAlt": "Two colleagues arrange sticky notes on a whiteboard while teammates work behind them"
+      },
+      {
+        "slug": "creative-testing-meta-tiktok",
+        "title": "Creative testing on Meta and TikTok without burning budget",
+        "excerpt": "How to size a test, when to call it and what to carry into the next round.",
+        "date": "2 Dec 2026",
+        "author": "Marta Kowalski",
+        "cover": "/images/blog/creative-testing-meta-tiktok.webp",
+        "coverAlt": "A creator films himself with a phone mounted on a handheld stabiliser"
+      },
+      {
+        "slug": "seo-google-ads-one-keyword-plan",
+        "title": "SEO and Google Ads on one keyword plan",
+        "excerpt": "Where organic and paid should overlap, and where paying twice is a waste.",
+        "date": "25 Nov 2026",
+        "author": "Sofia Lindqvist",
+        "cover": "/images/blog/seo-google-ads-one-keyword-plan.webp",
+        "coverAlt": "A person types on a laptop at a wooden desk, seen over the shoulder"
+      },
+      {
+        "slug": "attribution-after-cookies",
+        "title": "Attribution after cookies: what still holds up",
+        "excerpt": "Server-side signals, incrementality tests and the limits of platform reporting.",
+        "date": "18 Nov 2026",
+        "author": "Daniel Reed",
+        "cover": "/images/blog/attribution-after-cookies.webp",
+        "coverAlt": "A laptop on a sofa showing a dashboard with charts and a world map"
       }
     ]
   },
