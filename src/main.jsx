@@ -8,13 +8,15 @@
 // The list of addresses lives in src/lib/pages.js (the header and footer menu uses the same list).
 // Each page also has its own HTML file (about/index.html, privacy/index.html, legal/index.html, 404.html) with the right title,
 // so the pages work on any static hosting without extra settings.
+// Speed: every page lives in its own file and a visitor downloads only the page they opened.
+// The HTML file of a page also names that page's file (the first <script> line), so it downloads
+// at the same time as this one instead of after it.
 import { StrictMode, Suspense, lazy } from 'react'
 import { createRoot } from 'react-dom/client'
 import './styles/globals.css'
 import site from './content/site.json'
-import App from './App.jsx'
 import { pages, currentPath } from './lib/pages'
-// Pages other than home load in their own small files only when opened, so the home page downloads less.
+const App = lazy(() => import('./App.jsx'))
 const About = lazy(() => import('./pages/About.jsx'))
 const DocumentPage = lazy(() => import('./pages/DocumentPage.jsx'))
 const NotFound = lazy(() => import('./pages/NotFound.jsx'))
