@@ -21,6 +21,8 @@ import { CurrencySelect } from '@/components/ui/currency-select'
 import { InfoTable } from '@/components/ui/info-table'
 import { CardCaption } from '@/components/ui/card-caption'
 import { StatCard } from '@/components/ui/stat-card'
+import { AboutVisual } from '@/components/ui/about-visual'
+import { SplitRow } from '@/components/ui/split-row'
 import { IndustryCard } from '@/components/ui/industry-card'
 import { PlanCard } from '@/components/ui/plan-card'
 import { PlanRow } from '@/components/ui/plan-row'
@@ -71,7 +73,9 @@ const textStyles = [
   ['typo/display/72 - semibold', 'text-display-72 font-semibold', '40 → 72'],
   ['typo/display/64 - semibold', 'text-display-64 font-semibold', '36 → 64'],
   ['typo/display/48 - semibold', 'text-display-48 font-semibold', '32 → 48'],
+  ['typo/display/48 - semibold · page title', 'text-display-48-page font-semibold', '40 → 48 (About)'],
   ['typo/display/40 - semibold', 'text-display-40 font-semibold', '28 → 40'],
+  ['typo/display/40 - semibold · fixed', 'text-display-40-fixed font-semibold', '40 (About stats)'],
   ['typo/header/32 - semibold', 'text-header-32 font-semibold', '24 → 32'],
   ['typo/header/24 - semibold', 'text-header-24 font-semibold', '20 → 24'],
   ['typo/header/20 - bold', 'text-header-20 font-bold', '18 → 20'],
@@ -92,6 +96,7 @@ const textStyles = [
   ['typo/button/16 - medium', 'text-button-16 font-medium', '16'],
   ['typo/button/15 - medium', 'text-button-15 font-medium', '15'],
   ['typo/button/13 - medium', 'text-button-13 font-medium', '13'],
+  ['typo/mockup/22 - semibold', 'text-mockup-22 font-semibold', '22 (illustrations)', '4.4×'],
 ]
 
 const radii = [
@@ -590,6 +595,25 @@ export default function Styleguide() {
         <p className="text-body-14 text-gray-600">Сверху вниз справа: Stat card и Card caption.</p>
         <h3 className="text-header-20 font-bold">Industry card</h3>
         <IndustryCard {...demoIndustry} />
+      </Section>
+
+      <Section title="About page">
+        <p className="text-body-14 text-gray-600">
+          Части страницы About. Иллюстрация собрана из готовых компонентов (Plan card, Channel chip, карточки) и уменьшается целиком
+          вместе с шириной экрана; на узком экране показывается её телефонный вариант.
+        </p>
+        <h3 className="text-header-20 font-bold">About visual</h3>
+        <AboutVisual text={site.about.hero.visual} plan={site.closing.plan} />
+        <h3 className="text-header-20 font-bold">Stat card · size="l"</h3>
+        <div className="grid gap-3 md:grid-cols-3 md:gap-5">
+          {site.about.stats.map((stat) => (
+            <StatCard key={stat.caption} size="l" value={stat.value} caption={stat.caption} />
+          ))}
+        </div>
+        <h3 className="text-header-20 font-bold">Split row</h3>
+        <SplitRow label="Label" title="Heading on the left">
+          <p className="text-body-16 text-gray-600">Content on the right: paragraphs or a table. On phones and tablets the heading goes above the content.</p>
+        </SplitRow>
       </Section>
 
       <Section title="Partner award · Client logos">

@@ -719,6 +719,67 @@
       }
     ]
   },
+  "about": {
+    "metaTitle": "About — ESEO Marketing",
+    "hero": {
+      "title": "A senior team for\naccountable growth.",
+      "subtitle": "ESEO Marketing plans and runs acquisition for enterprise brands in Europe and North America, measured in the numbers finance uses.",
+      "visual": {
+        "alt": "How we work: a growth plan across four channels, one shared scorecard, and the first six weeks — diagnose, design, decide.",
+        "stepsTitle": "First six weeks",
+        "steps": [
+          "Diagnose",
+          "Design",
+          "Decide"
+        ],
+        "scoreLabel": "Shared scorecard · MER",
+        "scoreValue": "4.4×"
+      }
+    },
+    "stats": [
+      {
+        "value": "33",
+        "caption": "Brands worked with"
+      },
+      {
+        "value": "10+",
+        "caption": "Markets"
+      },
+      {
+        "value": "4",
+        "caption": "Channels under one plan"
+      }
+    ],
+    "story": {
+      "label": "Our story",
+      "title": "Why ESEO exists",
+      "paragraphs": [
+        "ESEO exists because we believe senior products demand senior thinking, and everything we build holds to that principle. Startups move fast and test constantly, but speed only pays off when each hypothesis is precise.",
+        "We help startups of every size form the right hypotheses."
+      ]
+    },
+    "company": {
+      "title": "Legal details",
+      "rows": [
+        {
+          "label": "Legal entity",
+          "value": "ESEO LIMITED"
+        },
+        {
+          "label": "Registered in",
+          "value": "Hong Kong"
+        },
+        {
+          "label": "Registered address",
+          "value": "8/F., China Hong Kong Tower, 8–12 Hennessy Road, Wan Chai, Hong Kong"
+        },
+        {
+          "label": "Email",
+          "value": "info@eseoads.com"
+        }
+      ]
+    }
+  },
   "privacy": {
     "metaTitle": "Privacy Policy — ESEO Marketing",
     "label": "Legal",

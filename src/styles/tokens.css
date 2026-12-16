@@ -98,6 +98,14 @@
   --text-display-40: clamp(1.75rem, 1.4714rem + 1.143vw, 2.5rem);     /* 28 → 40 */
   --text-display-40--line-height: 1.1;
   --text-display-40--letter-spacing: -0.03em;
+  /* Page title of inner pages (About): Figma mobile "typo/display/40" (390) → desktop "typo/display/48" (the 1280 frame) */
+  --text-display-48-page: clamp(2.5rem, 2.2809rem + 0.899vw, 3rem);   /* 40 → 48 */
+  --text-display-48-page--line-height: 1.1;
+  --text-display-48-page--letter-spacing: -0.04em;
+  /* typo/display/40 that stays 40 on phones too (About stat numbers, as in Figma mobile) */
+  --text-display-40-fixed: 2.5rem;
+  --text-display-40-fixed--line-height: 1.1;
+  --text-display-40-fixed--letter-spacing: -0.03em;
 
   --text-header-32: clamp(1.5rem, 1.3143rem + 0.762vw, 2rem);         /* 24 → 32 */
   --text-header-32--line-height: 1.15;
@@ -141,6 +149,11 @@
   --text-button-13: 0.8125rem;
   --text-button-13--line-height: 1;
 
+  /* Figma "typo/mockup/..." — text inside small interface pictures (About illustration) */
+  --text-mockup-22: 1.375rem;
+  --text-mockup-22--line-height: 1.15;
+  --text-mockup-22--letter-spacing: -0.02em;
+
   /* Spacing: Figma has no spacing variables, so we use a 4px step (p-1 = 4px, p-4 = 16px). */
   --spacing: 0.25rem;
   --space-section: clamp(4rem, 2.5143rem + 6.095vw, 8rem);        /* gap between sections, 64 → 128 */
@@ -162,6 +175,8 @@
   --spacing-not-found: calc(100svh - 4.5625rem);
   /* Info row label column on Legal pages from Figma: 224 → w-info-label */
   --spacing-info-label: 14rem;
+  /* About page: heading column beside the text ("Why ESEO exists", "Legal details") from Figma: 400 → lg:w-side-heading */
+  --spacing-side-heading: 25rem;
   /* Partners & clients (Figma "Partner award", "Client logo"): award height 58 → h-award, logo slot 32 → h-client-logo,
      logo slot on phones 28 → h-client-logo-sm */
   --spacing-award: 3.625rem;
@@ -284,6 +299,11 @@
   --gradient-eng-blob-5: radial-gradient(closest-side, rgb(255 255 255 / 0.9), rgb(255 255 255 / 0));
   --gradient-eng-blob-6: radial-gradient(closest-side, rgb(36 91 232 / 0.9), rgb(77 120 240 / 0.6) 40%, rgb(169 193 255 / 0.28) 75%, rgb(220 231 255 / 0));
   --gradient-eng-highlight: radial-gradient(closest-side, rgb(36 91 232 / 0.95), rgb(91 134 255 / 0.7) 40%, rgb(169 193 255 / 0.3) 72%, rgb(220 231 255 / 0));
+  /* About hero illustration (Figma "Visual · How we work (UI)"): three blurred one-colour blobs on brand/50.
+     A one-colour "gradient" lets GradientScene draw them like the other decor; opacity and blur are in gradients.js. */
+  --gradient-about-blob-100: linear-gradient(var(--color-brand-100), var(--color-brand-100));
+  --gradient-about-blob-200: linear-gradient(var(--color-brand-200), var(--color-brand-200));
+  --gradient-about-blob-600: linear-gradient(var(--color-brand-600), var(--color-brand-600));
   /* Closing: blue circles (Figma "Blue circles") */
   --gradient-closing-large: radial-gradient(closest-side, rgb(36 91 232 / 0.75), rgb(127 162 255 / 0.38) 55%, rgb(219 232 255 / 0));
   --gradient-closing-medium: radial-gradient(closest-side, rgb(91 134 255 / 0.6), rgb(127 162 255 / 0.3) 55%, rgb(219 232 255 / 0));

@@ -5,6 +5,7 @@
 // To add a page: add its address here, show it in main.jsx, and add its HTML file (see vite.config.js).
 const pages = {
   '/': 'home',
+  '/about': 'about',
   '/privacy': 'privacy',
   '/legal': 'legal',
   '/styleguide': 'styleguide',
