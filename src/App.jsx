@@ -8,12 +8,14 @@ import { Hero } from '@/components/sections/Hero'
 import { PartnersClients } from '@/components/sections/PartnersClients'
 import { Principles } from '@/components/sections/Principles'
 import { Approach } from '@/components/sections/Approach'
+import { CaseResults } from '@/components/sections/CaseResults'
 import { CaseStudies } from '@/components/sections/CaseStudies'
 import { Industries } from '@/components/sections/Industries'
 import { BusinessCase } from '@/components/sections/BusinessCase'
 import { RoadmapSection } from '@/components/sections/RoadmapSection'
 import { Engagements } from '@/components/sections/Engagements'
 import { Faq } from '@/components/sections/Faq'
+import { Insights } from '@/components/sections/Insights'
 import { Closing } from '@/components/sections/Closing'
 import IconSeo from '@/components/icons/IconSeo'
 import logoGoogleAds from '@/assets/icons/google-ads.svg'
@@ -46,12 +48,14 @@ export default function App() {
           <PartnersClients text={site.partners} />
           <Principles text={site.principles} />
           <Approach text={site.approach} onCta={openTalk} />
+          <CaseResults text={site.caseResults} />
           <CaseStudies text={site.caseStudies} />
           <Industries text={site.industries} onCta={openTalk} />
           <BusinessCase text={site.businessCase} currencies={site.currencies} currency={currency} onCurrencyChange={setCurrency} />
           <RoadmapSection text={site.roadmap} />
           <Engagements text={site.engagements} onCta={openTalk} />
           <Faq text={site.faq} />
+          <Insights text={site.insights} />
           <Closing text={site.closing} onCta={openTalk} />
         </>
       )}

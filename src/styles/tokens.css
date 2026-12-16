@@ -173,6 +173,16 @@
   --spacing-case-card-sm: 18.75rem;
   --spacing-case-card-min: 23.75rem;
   --spacing-dot-active: 1.25rem;
+  /* Case study results (Figma "Case study card"): first number column 132 wide at the 48 number size → min-w-case-metric.
+     It is tied to the number size, so on phones (smaller numbers) the column shrinks with them. */
+  --spacing-case-metric: calc(var(--text-display-48) * 2.75);
+  /* Blog slider (Figma "Post card"): cover height 200 → h-post-cover; card width on phones 300 → w-post-card-sm.
+     From tablets the cards share the slider width, with the 20 gap between them:
+     two on screen → w-slide-half, three on screen → w-slide-third (360 at the Figma width 1120). */
+  --spacing-post-cover: 12.5rem;
+  --spacing-post-card-sm: 18.75rem;
+  --spacing-slide-half: calc((100% - 1.25rem) / 2);
+  --spacing-slide-third: calc((100% - 2.5rem) / 3);
   /* Case studies slider edge fade: cards fade out in the section side padding instead of being cut off.
      Fade width = section side padding (20 phone, 40 tablet, 80 desktop) → [mask-image:var(--mask-slider-fade)] */
   --slider-fade: 1.25rem;

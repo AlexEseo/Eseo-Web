@@ -30,7 +30,12 @@ import { Planner } from '@/components/ui/planner'
 import { PartnerAward } from '@/components/ui/partner-award'
 import { ClientLogos } from '@/components/ui/client-logos'
 import { CaseCard } from '@/components/ui/case-card'
-import { CaseSlider, SliderArrow } from '@/components/ui/case-slider'
+import { CaseSlider } from '@/components/ui/case-slider'
+import { SliderArrow } from '@/components/ui/slider-arrow'
+import { CaseStudyCard } from '@/components/ui/case-study-card'
+import { PostCard } from '@/components/ui/post-card'
+import { PostSlider } from '@/components/ui/post-slider'
+import { LinkButton } from '@/components/ui/link-button'
 import { useState } from 'react'
 import { LazyMotion, domAnimation } from 'motion/react'
 import { Reveal, RevealGroup, RevealItem } from '@/components/motion/reveal'
@@ -613,6 +618,11 @@ export default function Styleguide() {
                 <Token>{state}</Token>
               </div>
             ))}
+            <div className="flex items-center gap-4">
+              <SliderArrow direction="prev" tone="brand" aria-label="Previous" />
+              <SliderArrow direction="next" tone="brand" aria-label="Next" />
+              <Token>tone="brand" · блог</Token>
+            </div>
           </div>
         </div>
       </Section>
@@ -620,6 +630,47 @@ export default function Styleguide() {
       <Section title="Case studies slider · попробовать">
         <p className="text-body-14 text-gray-600">Стрелки, точки и свайп работают. Лента бесконечная, края плавно растворяются.</p>
         <CaseSlider items={site.caseStudies.items} labels={site.caseStudies} />
+      </Section>
+
+      <Section title="Case study card · Post card · Link button">
+        <div className="grid gap-6 md:grid-cols-2">
+          <div className="flex flex-col gap-2">
+            <CaseStudyCard {...site.caseResults.items[0]} linkLabel={site.caseResults.linkLabel} />
+            <Token>Case study card · страницы кейса ещё нет, ссылка не нажимается</Token>
+          </div>
+          <div className="flex flex-col gap-2">
+            <CaseStudyCard {...site.caseResults.items[2]} linkLabel={site.caseResults.linkLabel} href="#case" />
+            <Token>Case study card · со ссылкой (href)</Token>
+          </div>
+          <div className="flex flex-col gap-2">
+            <PostCard {...site.insights.posts[0]} meta={`${site.insights.posts[0].date} · ${site.insights.posts[0].author}`} />
+            <Token>Post card · страницы статьи ещё нет, карточка не нажимается</Token>
+          </div>
+          <div className="flex flex-col gap-2">
+            <PostCard {...site.insights.posts[1]} meta={`${site.insights.posts[1].date} · ${site.insights.posts[1].author}`} href="#post" />
+            <Token>Post card · со ссылкой (href): при наведении заголовок синеет</Token>
+          </div>
+          <div className="flex flex-col gap-2">
+            <PostCard title="Title" excerpt="Excerpt" meta="Date · Author" />
+            <Token>Post card · без фото</Token>
+          </div>
+          <div className="flex flex-col items-start gap-4">
+            {[['Link button · страницы ещё нет, не нажимается', {}], ['Link button · со ссылкой (href)', { href: '#all' }]].map(([state, props]) => (
+              <div key={state} className="flex items-center gap-4">
+                <LinkButton {...props}>{site.insights.readAll}</LinkButton>
+                <LinkButton variant="secondary" {...props}>{site.insights.readAll}</LinkButton>
+                <Token>{state}</Token>
+              </div>
+            ))}
+          </div>
+        </div>
+      </Section>
+
+      <Section title="Blog slider · попробовать">
+        <p className="text-body-14 text-gray-600">
+          Тот же слайдер, что у отзывов, но с началом и концом: на краях стрелка гаснет. На компьютере три карточки, на планшете две, на телефоне лента уходит за край экрана.
+        </p>
+        <PostSlider posts={site.insights.posts} labels={site.insights} more={{ title: site.insights.moreTitle, button: site.insights.readAll }} />
       </Section>
 
       <Section title="Roadmap">
