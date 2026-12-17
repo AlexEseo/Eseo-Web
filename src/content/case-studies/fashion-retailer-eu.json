@@ -1,0 +1,152 @@
+{
+  "metaTitle": "Case study · E-commerce — ESEO Marketing",
+  "label": "Case study · E-commerce",
+  "title": "Same traffic.\n20% more of it converts.",
+  "summary": "An established online fashion retailer had steady traffic but flat lead volume. In six months we rebuilt its search foundation and the pages people land on, and all three core numbers moved.",
+  "meta": [
+    {
+      "label": "Industry",
+      "value": "E-commerce"
+    },
+    {
+      "label": "Market",
+      "value": "Europe"
+    },
+    {
+      "label": "Channels",
+      "value": "SEO, Google Ads"
+    },
+    {
+      "label": "Duration",
+      "value": "6 months"
+    }
+  ],
+  "results": [
+    {
+      "value": "+12%",
+      "label": "Leads",
+      "caption": "6 months vs. the previous 6 months"
+    },
+    {
+      "value": "+15%",
+      "label": "Organic traffic",
+      "caption": "6 months vs. the previous 6 months"
+    },
+    {
+      "value": "+20%",
+      "label": "Conversion rate",
+      "caption": "6 months vs. the previous 6 months"
+    }
+  ],
+  "cover": "/images/cases/fashion-retailer-eu.webp",
+  "coverAlt": "A woman packs a pair of sneakers into a shipping box at a desk surrounded by parcels",
+  "glance": [
+    {
+      "label": "Client",
+      "value": "Under NDA"
+    },
+    {
+      "label": "Industry",
+      "value": "E-commerce"
+    },
+    {
+      "label": "Market",
+      "value": "Europe"
+    },
+    {
+      "label": "Channels",
+      "value": "SEO, Google Ads"
+    },
+    {
+      "label": "Timeline",
+      "value": "6 months"
+    },
+    {
+      "label": "Team",
+      "value": "Strategist, SEO lead, paid search lead"
+    }
+  ],
+  "challenge": [
+    "The retailer was investing in paid traffic every month, yet lead volume had stopped growing. Organic search brought a small share of visits, most of them on brand terms, and category pages were not ranking for the queries buyers actually use.",
+    "Fashion adds its own complication. The catalogue turns over with every season, so product pages appear and disappear within months, and whatever search visibility they earned goes with them.",
+    "Before we started, the team reported on sessions and spend by channel. Nobody could say which pages produced leads or where visitors dropped out, so every budget decision was a guess."
+  ],
+  "steps": [
+    {
+      "title": "Find the real constraint",
+      "text": "A technical and content audit showed two problems: category pages competed with each other for the same queries, and the path from landing page to lead form took too many steps."
+    },
+    {
+      "title": "Build a testable plan",
+      "text": "We agreed three measures with the client (leads, organic traffic and conversion rate) and built a backlog of page, content and form tests ranked by expected impact."
+    },
+    {
+      "title": "Scale what earns it",
+      "text": "Pages and tests that lifted conversion were rolled out across the catalogue. Paid budget moved away from queries that organic now covered and into the ones that still needed support."
+    }
+  ],
+  "obstacles": [
+    "Halfway through, the autumn collection went live and a large part of the catalogue was replaced. Pages that had just started to rank were taken down with the sold-out products, and growth in organic traffic stalled for several weeks.",
+    "We agreed new rules with the merchandising team: category pages stay permanent from season to season, and a sold-out product redirects to its closest match instead of returning an error. After that, each new collection added to search visibility instead of resetting it."
+  ],
+  "chart": {
+    "title": "Leads and organic traffic over six months",
+    "about": "TEMPORARY: only the end numbers are real. The monthly values in between are made up to show the shape of the curve — replace them with the client's monthly data.",
+    "ticks": [
+      100,
+      105,
+      110,
+      115
+    ],
+    "series": [
+      {
+        "name": "Leads",
+        "tone": "strong",
+        "values": [
+          100,
+          101.7,
+          103.6,
+          106.6,
+          109.1,
+          112
+        ],
+        "result": "+12%"
+      },
+      {
+        "name": "Organic traffic",
+        "tone": "light",
+        "values": [
+          100,
+          101,
+          103.9,
+          107.1,
+          111.6,
+          115
+        ],
+        "result": "+15%"
+      }
+    ],
+    "note": "Index: month 1 = 100."
+  },
+  "outcome": "Over six months leads grew by 12%, organic traffic by 15% and conversion rate by 20%. The gain in conversion mattered most: the same traffic now produces more leads, so each new visit from search is worth more than it was at the start.",
+  "resultRows": [
+    {
+      "label": "Leads",
+      "value": "+12%"
+    },
+    {
+      "label": "Organic traffic",
+      "value": "+15%"
+    },
+    {
+      "label": "Conversion rate",
+      "value": "+20%"
+    }
+  ],
+  "quote": {
+    "text": "“ESEO did more than bring us traffic. Sales went up, and the way we run the shop day to day got simpler along the way.”",
+    "name": "Head of E-commerce",
+    "role": "Company under NDA",
+    "initials": "HE"
+  }
+}

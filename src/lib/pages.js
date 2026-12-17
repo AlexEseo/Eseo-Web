@@ -32,9 +32,22 @@ const single = [
 ]
 
 // Collections: the content files are found automatically. "loaders" downloads one page's content only when it is opened.
+//   base:    the address part before the slug
+//   name / source: as in "single"
+//   loaders: the content files (found automatically)
+//   title:   text in the browser tab for a slug
+const caseTitle = (slug) => {
+  const item = site.caseResults.items.find((c) => c.slug === slug)
+  return item ? `${item.title} — ESEO Marketing` : 'Case study — ESEO Marketing'
+}
 const collections = [
-  // Filled in by the case study and blog stages, e.g.:
-  // { base: '/case-studies', name: 'caseStudy', source: 'src/pages/CaseStudy.jsx', loaders: import.meta.glob('../content/case-studies/*.json', { import: 'default' }), title: (slug) => ... },
+  {
+    base: '/case-studies',
+    name: 'caseStudy',
+    source: 'src/pages/CaseStudy.jsx',
+    loaders: import.meta.glob('../content/case-studies/*.json', { import: 'default' }),
+    title: caseTitle,
+  },
 ]
 
 const slugOf = (key) => key.split('/').pop().replace(/\.json$/, '')

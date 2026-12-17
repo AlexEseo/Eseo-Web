@@ -287,6 +287,20 @@
       }
     ]
   },
+  "caseStudy": {
+    "about": "Shared texts of the case study pages. Each case has its own file: src/content/case-studies/<slug>.json (the slug is the same as in caseResults.items).",
+    "back": "All case studies",
+    "backHref": "/#case-studies",
+    "glance": "At a glance",
+    "challenge": "The challenge",
+    "steps": "What we did",
+    "obstacles": "What got in the way",
+    "results": "The results",
+    "moreLabel": "More case studies",
+    "moreTitle": "Other results\nwe can show.",
+    "month": "Month",
+    "monthShort": "M"
+  },
   "caseStudies": {
     "label": "Case studies",
     "title": "Results our clients\nput their name to.",

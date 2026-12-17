@@ -1,0 +1,152 @@
+{
+  "metaTitle": "Case study · Subscription app — ESEO Marketing",
+  "label": "Case study · Subscription app",
+  "title": "Organic traffic, doubled.\nLeads up 31%.",
+  "summary": "A subscription app was paying for installs that never turned into subscribers. Over six months we moved the account to retention signals and rebuilt organic acquisition, and leads grew by almost a third.",
+  "meta": [
+    {
+      "label": "Industry",
+      "value": "Subscription app"
+    },
+    {
+      "label": "Market",
+      "value": "North America"
+    },
+    {
+      "label": "Channels",
+      "value": "SEO, Meta, TikTok"
+    },
+    {
+      "label": "Duration",
+      "value": "6 months"
+    }
+  ],
+  "results": [
+    {
+      "value": "+31%",
+      "label": "Leads",
+      "caption": "6 months vs. the previous 6 months"
+    },
+    {
+      "value": "+105%",
+      "label": "Organic traffic",
+      "caption": "6 months vs. the previous 6 months"
+    },
+    {
+      "value": "+37%",
+      "label": "Conversion rate",
+      "caption": "6 months vs. the previous 6 months"
+    }
+  ],
+  "cover": "/images/cases/subscription-app-north-america.webp",
+  "coverAlt": "A woman on a leather sofa scrolls through an app on her phone",
+  "glance": [
+    {
+      "label": "Client",
+      "value": "Under NDA"
+    },
+    {
+      "label": "Industry",
+      "value": "Subscription app"
+    },
+    {
+      "label": "Market",
+      "value": "North America"
+    },
+    {
+      "label": "Channels",
+      "value": "SEO, Meta, TikTok"
+    },
+    {
+      "label": "Timeline",
+      "value": "6 months"
+    },
+    {
+      "label": "Team",
+      "value": "Strategist, SEO lead, paid social lead"
+    }
+  ],
+  "challenge": [
+    "The team was buying installs at a good price, but most new users left before the first payment. Organic search brought a small share of sign-ups, so growth depended almost entirely on paid campaigns optimised for the wrong event.",
+    "Subscriptions change the maths. The business earns its money back over months, not on the day of the install, and privacy limits on mobile mean the ad platforms see only part of what happens after it.",
+    "Reporting stopped at the install. Nobody could see which campaigns produced subscribers who stayed, so budget followed the cheapest installs."
+  ],
+  "steps": [
+    {
+      "title": "Find the real constraint",
+      "text": "The audit showed campaigns were optimised for installs, while the business earns from subscribers who stay past the first month. The problem was the signal sent to the platforms, not the creative."
+    },
+    {
+      "title": "Build a testable plan",
+      "text": "We agreed three measures (leads, organic traffic and conversion rate), set up retention events for the ad platforms and planned onboarding tests alongside a content plan for search."
+    },
+    {
+      "title": "Scale what earns it",
+      "text": "Campaigns that brought subscribers who stayed got more budget, install-only campaigns were cut. Organic content was built around the questions people ask before they choose an app."
+    }
+  ],
+  "obstacles": [
+    "The switch from installs to retention events came at a price. For the first weeks the platforms had far fewer signals to learn from, install volume dropped and the cost of each install went up. On the old dashboard it looked like the account was getting worse.",
+    "We had agreed the rule in advance: a four-week learning window, judged on the cost of a subscriber who stays, not the cost of an install. The team held to it, and by the end of the window the new campaigns were bringing fewer users but more paying ones."
+  ],
+  "chart": {
+    "title": "Leads and organic traffic over six months",
+    "about": "TEMPORARY: only the end numbers are real. The monthly values in between are made up to show the shape of the curve — replace them with the client's monthly data.",
+    "ticks": [
+      100,
+      150,
+      200,
+      250
+    ],
+    "series": [
+      {
+        "name": "Leads",
+        "tone": "strong",
+        "values": [
+          100,
+          104.3,
+          109.3,
+          117.1,
+          123.6,
+          131
+        ],
+        "result": "+31%"
+      },
+      {
+        "name": "Organic traffic",
+        "tone": "light",
+        "values": [
+          100,
+          107.4,
+          127.3,
+          149.4,
+          180.9,
+          205
+        ],
+        "result": "+105%"
+      }
+    ],
+    "note": "Index: month 1 = 100."
+  },
+  "outcome": "Over six months leads grew by 31%, organic traffic by 105% and conversion rate by 37%. Organic search more than doubled, so less of the growth had to be bought, and a better onboarding flow meant more of every channel’s traffic became a lead.",
+  "resultRows": [
+    {
+      "label": "Leads",
+      "value": "+31%"
+    },
+    {
+      "label": "Organic traffic",
+      "value": "+105%"
+    },
+    {
+      "label": "Conversion rate",
+      "value": "+37%"
+    }
+  ],
+  "quote": {
+    "text": "“They helped us make sense of the app stores and set up our channels properly. They also spotted a gap in our onboarding that we had missed, and fixing it lifted sales on its own.”",
+    "name": "Growth Manager",
+    "role": "Company under NDA",
+    "initials": "GM"
+  }
+}
