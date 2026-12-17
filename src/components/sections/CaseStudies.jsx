@@ -7,7 +7,7 @@ import { CaseSlider } from '@/components/ui/case-slider'
 
 function CaseStudies({ text }) {
   return (
-    <section data-slot="case-studies" className="px-5 py-16 md:px-10 md:py-24 lg:px-20">
+    <section data-slot="case-studies" className="@container px-5 py-16 md:px-10 md:py-24 lg:px-20">
       <div className="mx-auto flex max-w-(--container-page) flex-col gap-8 md:gap-12">
         <Reveal>
           <SectionHeading align="left" label={text.label} title={text.title} description={text.description} />
