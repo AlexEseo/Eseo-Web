@@ -182,11 +182,10 @@
   --spacing-award: 3.625rem;
   --spacing-client-logo: 2rem;
   --spacing-client-logo-sm: 1.75rem;
-  /* Case studies (Figma "Case card"): card width 360 → w-case-card, on phones 300 → w-case-card-sm,
-     minimum height 380 → min-h-case-card; active pagination dot 20 wide → w-dot-active */
+  /* Case studies (Figma "Case card"): card width 360 → w-case-card, on phones 300 → w-case-card-sm
+     (height: all cards as tall as the longest quote); active pagination dot 20 wide → w-dot-active */
   --spacing-case-card: 22.5rem;
   --spacing-case-card-sm: 18.75rem;
-  --spacing-case-card-min: 23.75rem;
   --spacing-dot-active: 1.25rem;
   /* Case study results (Figma "Case study card"): first number column 132 wide at the 48 number size → min-w-case-metric.
      It is tied to the number size, so on phones (smaller numbers) the column shrinks with them. */
@@ -205,6 +204,10 @@
 
   /* Layout */
   --container-page: 70rem;       /* content width 1120 from Figma Header and Footer */
+  /* Sliders that run to the screen edges (testimonials, blog): how far the strip reaches past the content column
+     on desktop = the section side padding (80) + the empty space beside the 1120 column on wide screens.
+     "cqw" = share of the section's inner width (the section is a @container). */
+  --spacing-bleed: calc(max(0rem, (100cqw - var(--container-page)) / 2) + 5rem);
   --container-hero-copy: 47.5rem; /* Hero title width, from Figma: 760 */
   --container-hero-sub: 30rem;    /* Hero subtitle width, from Figma: 480 */
   --container-convergence: 55rem; /* Channel convergence illustration width, from Figma: 880 */

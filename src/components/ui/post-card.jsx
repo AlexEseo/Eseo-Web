@@ -28,7 +28,7 @@ function PostCard({ cover, coverAlt = '', title, excerpt, meta, href, className 
         <div className="flex flex-col gap-2">
           <h3
             className={cn(
-              'text-header-20 font-bold text-gray-900',
+              'text-header-20 font-semibold text-gray-900',
               href && 'transition-colors duration-(--duration-fast) ease-(--ease-standard) group-hover:text-brand-600',
             )}
           >
