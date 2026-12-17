@@ -13,9 +13,14 @@ const pages = {
 }
 
 // The address of the open page without the trailing slash: "/about/" and "/about/index.html" → "/about".
-const currentPath = () => window.location.pathname.replace(/\/(index\.html)?$/, '') || '/'
+// When ready-made HTML is built at publish time there is no browser, so the address is given by hand (setPath).
+let givenPath = null
+const setPath = (path) => {
+  givenPath = path
+}
+const currentPath = () => givenPath ?? (window.location.pathname.replace(/\/(index\.html)?$/, '') || '/')
 
 // Menu links (site.json → nav) whose pages already exist.
 const liveNav = (nav) => nav.filter((link) => link.href in pages)
 
-export { pages, currentPath, liveNav }
+export { pages, currentPath, setPath, liveNav }
