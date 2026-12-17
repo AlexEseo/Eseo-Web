@@ -4,11 +4,8 @@
 // Props: text (site.closing), onCta.
 import { Reveal } from '@/components/motion/reveal'
 import { Button } from '@/components/ui/button'
-import { IconBadge } from '@/components/ui/icon-badge'
-import { PlanCard } from '@/components/ui/plan-card'
-import { PlanRow } from '@/components/ui/plan-row'
+import { GrowthPlan } from '@/components/ui/growth-plan'
 import { SectionLabel } from '@/components/ui/section-label'
-import { badgeIcons } from '@/lib/badge-icons'
 
 // Circles: [token, left, top, size] in Figma pixels of the 640 × 380 right half.
 const circles = [
@@ -17,26 +14,6 @@ const circles = [
   ['--gradient-closing-small', 490, 10, 104],
 ]
 const pct = (v, total) => `${(v / total) * 100}%`
-
-function Plan({ rows }) {
-  return (
-    <PlanCard className="w-full max-w-(--container-card-wide)">
-      {rows.map((row) => (
-        <PlanRow
-          key={row.title}
-          title={row.title}
-          subtitle={row.subtitle}
-          checked={row.checked}
-          badges={row.badges.map(([color, icon]) => (
-            <IconBadge key={icon} color={color}>
-              {badgeIcons[icon]}
-            </IconBadge>
-          ))}
-        />
-      ))}
-    </PlanCard>
-  )
-}
 
 function Closing({ text, onCta }) {
   return (
@@ -61,7 +38,7 @@ function Closing({ text, onCta }) {
         {/* Figma rotation −3° = 3° clockwise, turned around the card's top-left corner (Figma keeps x/y there) */}
         <div className="absolute origin-top-left rotate-3" style={{ left: pct(86, 640), top: pct(60, 380), width: pct(400, 640) }}>
           <Reveal delay={0.15}>
-            <Plan rows={text.plan} />
+            <GrowthPlan rows={text.plan} className="w-full max-w-(--container-card-wide)" />
           </Reveal>
         </div>
         {/* Red "Magnet" pin on the card */}
@@ -81,7 +58,7 @@ function Closing({ text, onCta }) {
           <p className="text-body-12 text-gray-600">{text.note}</p>
         </Reveal>
         <Reveal className="lg:hidden">
-          <Plan rows={text.plan} />
+          <GrowthPlan rows={text.plan} className="w-full max-w-(--container-card-wide)" />
         </Reveal>
       </div>
     </section>

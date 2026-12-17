@@ -56,3 +56,23 @@ export const engagementsScene = {
     { token: '--gradient-eng-highlight', x: 960, y: 280, w: 240, h: 298, blur: 64, rotate: 44, blend: 'plus-lighter', to: { x: 900, y: 320, w: 260, h: 320, rotate: 44 } },
   ],
 }
+
+// About hero illustration (Figma "Visual · How we work (UI)"): three blurred blobs on a brand/50 card.
+// Desktop frame 1120 × 440 (blur/layer-xl · 140), phone frame 350 × 406 (blur/layer-lg · 90).
+export const aboutSceneDesktop = {
+  frame: [1120, 440],
+  layers: [
+    { token: '--gradient-about-blob-100', x: 112, y: 176, w: 784, h: 440, blur: 140 },
+    { token: '--gradient-about-blob-600', x: 672, y: -132, w: 560, h: 440, blur: 140, opacity: 0.16 },
+    { token: '--gradient-about-blob-200', x: -168, y: -88, w: 504, h: 396, blur: 140, opacity: 0.9 },
+  ],
+}
+
+export const aboutSceneMobile = {
+  frame: [350, 406],
+  layers: [
+    { token: '--gradient-about-blob-200', x: -105, y: -66, w: 315, h: 228, blur: 90, opacity: 0.9 },
+    { token: '--gradient-about-blob-100', x: 140, y: 117, w: 315, h: 228, blur: 90 },
+    { token: '--gradient-about-blob-600', x: 35, y: 276, w: 280, h: 205.2, blur: 90, opacity: 0.16 },
+  ],
+}

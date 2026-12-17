@@ -1,5 +1,5 @@
 // Vite settings: React, Tailwind, the "@" shortcut for the src folder,
-// and one HTML file per page (home, privacy, legal, 404) so every address works on static hosting.
+// and one HTML file per page (home, about, privacy, legal, 404) so every address works on static hosting.
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
@@ -14,6 +14,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: path.resolve(import.meta.dirname, 'index.html'),
+        about: path.resolve(import.meta.dirname, 'about/index.html'),
         privacy: path.resolve(import.meta.dirname, 'privacy/index.html'),
         legal: path.resolve(import.meta.dirname, 'legal/index.html'),
         notFound: path.resolve(import.meta.dirname, '404.html'),
