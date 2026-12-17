@@ -3,7 +3,8 @@
 // Phone: all four fields one under another (Figma "Contacts · mobile").
 // Checks: the same as in the "Let's talk" form (src/lib/form-checks.js), with the same messages (site.json → form.fields).
 // Day: the next 10 working days, counted in the visitor's browser (src/lib/work-days.js); the first one is chosen
-// once the page is running. Time: the list in site.json → contact.card.time (no time zone, as asked in Figma).
+// once the page is running. Time: the list in site.json → contact.card.time, in US Central Time: the field shows
+// the zone as a small grey hint (time.hint), and the email gets the time with the zone (time.zone).
 // Sending: the answers go to Web3Forms (site.json → form.endpoint + accessKey), which emails them to info@eseoads.com.
 // Then the visitor is taken to the "Request received" page (contact.card.successPath).
 // If sending fails, a message (form.error) appears above the button and the answers stay in the fields.
@@ -52,7 +53,7 @@ function CallRequest({ text, form, send = true }) {
     if (Object.values(found).some(Boolean) || !send) return
 
     data.set('day', day)
-    data.set('time', time)
+    data.set('time', `${time} ${text.time.zone}`)
     data.append('access_key', form.accessKey)
     data.append('subject', text.emailSubject)
     data.append('from_name', form.fromName)
@@ -106,7 +107,7 @@ function CallRequest({ text, form, send = true }) {
         <Field id="cr-day" label={text.day.label} className="md:flex-1">
           <SelectField id="cr-day" options={days} placeholder={text.day.placeholder} value={day} onValueChange={setDay} />
         </Field>
-        <Field id="cr-time" label={text.time.label} className="md:flex-1">
+        <Field id="cr-time" label={text.time.label} hint={text.time.hint} className="md:flex-1">
           <SelectField id="cr-time" options={text.time.options} placeholder={text.time.placeholder} value={time} onValueChange={setTime} />
         </Field>
       </div>

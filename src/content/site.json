@@ -932,7 +932,7 @@
       },
       {
         "label": "Working hours",
-        "value": "Mon–Fri, 9 AM – 10 PM"
+        "value": "Mon–Fri, 9 AM – 10 PM, US Central Time"
       }
     ],
     "card": {
@@ -945,6 +945,8 @@
       },
       "time": {
         "label": "Preferred time",
+        "hint": "US Central Time",
+        "zone": "CT (US Central Time)",
         "placeholder": "Choose a time",
         "default": "10:00 AM",
         "options": [

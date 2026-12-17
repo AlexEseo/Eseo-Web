@@ -1,7 +1,7 @@
 // Contact: the Contact page (/contact). Figma page "Contacts" (frames "Contacts" and "Contacts · mobile").
 // Desktop (from 1024): two columns — on the left the heading and the contact details, on the right the
 // "Book an intro call" card. Phone and tablet: one column — heading, the card, then the contact details.
-// The time zone is left out everywhere (Figma comment). Texts: site.json → contact; form texts: site.json → form.
+// Times are in US Central Time: it is written in "Working hours" and next to the time field. Texts: site.json → contact; form texts: site.json → form.
 // No footer (decided in review): the page fills the screen and the content sits in the middle of it (PageShell fill),
 // like the 404 and "Request received" pages. The menu in the header still leads everywhere.
 import { useEffect } from 'react'
