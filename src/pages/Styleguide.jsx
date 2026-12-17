@@ -55,6 +55,7 @@ import { Header } from '@/components/sections/Header'
 import { Footer } from '@/components/sections/Footer'
 import { LetsTalk } from '@/components/sections/LetsTalk'
 import { CallRequest } from '@/components/sections/CallRequest'
+import { ContactBackdrop } from '@/components/ui/contact-backdrop'
 import { CaseChart } from '@/components/ui/case-chart'
 import { CaseMeta } from '@/components/ui/case-meta'
 import { CaseQuote } from '@/components/ui/case-quote'
@@ -805,9 +806,12 @@ export default function Styleguide() {
         </div>
       </Section>
 
-      <Section title="Call request form · попробовать (Contact page)">
-        <div className="max-w-(--container-modal)">
-          <CallRequest text={site.contact.card} form={site.form} send={false} />
+      <Section title="Call request form · попробовать (Contact page) · Contact backdrop (кружки с параллаксом — поводите мышью)">
+        <div className="relative isolate overflow-hidden py-10">
+          <ContactBackdrop className="inset-y-0 right-0 -z-10 w-1/2" />
+          <div className="max-w-(--container-modal)">
+            <CallRequest text={site.contact.card} form={site.form} send={false} />
+          </div>
         </div>
       </Section>
 

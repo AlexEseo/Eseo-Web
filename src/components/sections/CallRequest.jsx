@@ -1,4 +1,5 @@
 // CallRequest: the "Book an intro call" card with its form, on the Contact page. Figma "Card · Book an intro call".
+// Look: white card with a light border and the soft blue shadow (shadow-glass-card), so it stands out over the Contact decor.
 // Fields: name, work email (side by side from tablet up), preferred day, preferred time (also side by side).
 // Phone: all four fields one under another (Figma "Contacts · mobile").
 // Checks: the same as in the "Let's talk" form (src/lib/form-checks.js), with the same messages (site.json → form.fields).
@@ -71,7 +72,7 @@ function CallRequest({ text, form, send = true }) {
   }
 
   return (
-    <form noValidate onSubmit={handleSubmit} className="flex flex-col gap-5 rounded-20 bg-gray-50 p-6 md:p-8">
+    <form noValidate onSubmit={handleSubmit} className="flex flex-col gap-5 rounded-20 border border-gray-200 bg-gray-0 p-6 shadow-glass-card md:p-8">
       <div className="flex flex-col gap-2">
         <h2 className="text-header-24 font-semibold text-gray-900">{text.title}</h2>
         <p className="text-body-16 text-gray-600">{text.body}</p>

@@ -392,6 +392,8 @@
   /* Closing background circles float slower and further than the Hero orbs */
   --duration-float-slow: 11s;
   --motion-float-distance-large: 3rem;
+  /* Contact decor: light parallax — how far the nearest layer shifts when the mouse is at the screen edge */
+  --motion-parallax-distance: 1.5rem;
   /* Glass orbs in the Hero float up and down slowly: one full cycle, and how high they rise */
   --duration-float: 7s;
   --motion-float-distance: 1.5rem;
