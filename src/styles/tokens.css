@@ -171,8 +171,11 @@
   --spacing-currency-menu: 12.5rem;
   /* Header select (currency pill in header and footer) height from Figma: 32 → h-header-select */
   --spacing-header-select: 2rem;
-  /* 404 page: full screen height minus the header (73: 32 content + 2×20 padding + 1 line) → min-h-not-found */
-  --spacing-not-found: calc(100svh - 4.5625rem);
+  /* Header height (73: 32 content + 2×20 padding + 1 line). Links to a block (/#case-studies) stop this far
+     below the top of the screen, so the sticky header does not cover the block's title → scroll-mt-header */
+  --spacing-header: 4.5625rem;
+  /* 404 and "Request received" pages: full screen height minus the header → min-h-not-found */
+  --spacing-not-found: calc(100svh - var(--spacing-header));
   /* Info row label column on Legal pages from Figma: 224 → w-info-label */
   --spacing-info-label: 14rem;
   /* About page: heading column beside the text ("Why ESEO exists", "Legal details") from Figma: 400 → lg:w-side-heading */

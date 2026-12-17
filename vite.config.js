@@ -1,5 +1,7 @@
 // Vite settings: React, Tailwind, the "@" shortcut for the src folder,
-// and one HTML file per page (home, about, privacy, legal, 404) so every address works on static hosting.
+// and two HTML files: index.html (home) and page.html (the template for every other page).
+// scripts/prerender.mjs then makes one HTML file per page from the list in src/lib/pages.js, so every address works
+// on static hosting. It reads the "manifest" (which code file belongs to which page) and deletes it afterwards.
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
@@ -11,13 +13,11 @@ export default defineConfig({
     alias: { '@': path.resolve(import.meta.dirname, 'src') },
   },
   build: {
+    manifest: true,
     rollupOptions: {
       input: {
         main: path.resolve(import.meta.dirname, 'index.html'),
-        about: path.resolve(import.meta.dirname, 'about/index.html'),
-        privacy: path.resolve(import.meta.dirname, 'privacy/index.html'),
-        legal: path.resolve(import.meta.dirname, 'legal/index.html'),
-        notFound: path.resolve(import.meta.dirname, '404.html'),
+        page: path.resolve(import.meta.dirname, 'page.html'),
       },
     },
   },

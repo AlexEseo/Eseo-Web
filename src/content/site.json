@@ -2,17 +2,6 @@
   "meta": {
     "title": "ESEO Marketing — growth you can account for"
   },
-  "routes": {
-    "about": "Planned pages that are not built yet. While \"live\" is false, buttons, cards and links that lead to the page are shown but do nothing. Set \"live\" to true when the page is published.",
-    "insights": {
-      "path": "/insights",
-      "live": false
-    },
-    "caseStudies": {
-      "path": "/case-studies",
-      "live": false
-    }
-  },
   "hero": {
     "label": "Enterprise acquisition · Europe & North America",
     "title": "Growth you can account for",
@@ -141,7 +130,7 @@
   "nav": [
     {
       "label": "Case studies",
-      "href": "/case-studies"
+      "href": "/#case-studies"
     },
     {
       "label": "About",
@@ -773,6 +762,63 @@
         }
       ]
     }
+  },
+  "contact": {
+    "metaTitle": "Contact — ESEO Marketing",
+    "label": "Contact",
+    "title": "Bring the growth\nquestion.",
+    "body": "Book a 30-minute intro call with a senior strategist. Prefer to write? Email us and we reply within one business day.",
+    "details": [
+      {
+        "label": "Email",
+        "value": "info@eseoads.com"
+      },
+      {
+        "label": "Working hours",
+        "value": "Mon–Fri, 9 AM – 10 PM"
+      }
+    ],
+    "card": {
+      "title": "Book an intro call",
+      "body": "Pick a day and a time. We’ll confirm the 30-minute call by email.",
+      "day": {
+        "label": "Preferred day",
+        "placeholder": "Choose a day",
+        "about": "Choices: the next 10 working days (Mon–Fri), counted in the visitor's browser."
+      },
+      "time": {
+        "label": "Preferred time",
+        "placeholder": "Choose a time",
+        "default": "10:00 AM",
+        "options": [
+          "9:00 AM",
+          "10:00 AM",
+          "11:00 AM",
+          "12:00 PM",
+          "1:00 PM",
+          "2:00 PM",
+          "3:00 PM",
+          "4:00 PM",
+          "5:00 PM",
+          "6:00 PM",
+          "7:00 PM",
+          "8:00 PM",
+          "9:00 PM"
+        ]
+      },
+      "submit": "Request a call",
+      "emailSubject": "Intro call request from the website",
+      "successPath": "/success"
+    }
+  },
+  "success": {
+    "metaTitle": "Request received — ESEO Marketing",
+    "code": "OK",
+    "label": "Request received",
+    "title": "Your request\nis with us.",
+    "body": "We’ll confirm the day and time of your call by email within one business day. Until then, see what we have done for others.",
+    "home": "Back to homepage",
+    "writePrefix": "Questions? Write to"
   },
   "privacy": {
     "metaTitle": "Privacy Policy — ESEO Marketing",

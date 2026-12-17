@@ -4,12 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <title>Page not found — ESEO Marketing</title>
+    <title>ESEO Marketing</title>
   </head>
   <body>
-    <div id="root" data-page="notFound"></div>
-    <!-- Speed: this page's own code starts downloading together with the main file, not after it. -->
-    <script type="module" src="/src/pages/NotFound.jsx"></script>
+    <!-- Template for every page except home. When the site is published, scripts/prerender.mjs copies it once per page
+         (src/lib/pages.js), with the page's title, its code file and its finished text. This file itself is then removed. -->
+    <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
