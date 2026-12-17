@@ -47,6 +47,12 @@ import { Header } from '@/components/sections/Header'
 import { Footer } from '@/components/sections/Footer'
 import { LetsTalk } from '@/components/sections/LetsTalk'
 import { CallRequest } from '@/components/sections/CallRequest'
+import { CaseChart } from '@/components/ui/case-chart'
+import { CaseMeta } from '@/components/ui/case-meta'
+import { CaseQuote } from '@/components/ui/case-quote'
+import { CaseResultCard } from '@/components/ui/case-result-card'
+import { CaseStep } from '@/components/ui/case-step'
+import sampleCase from '@/content/case-studies/fashion-retailer-eu.json'
 import { StatusScreen } from '@/components/sections/StatusScreen'
 import IconSeo12 from '@/components/icons/IconSeo12'
 import IconTarget from '@/components/icons/IconTarget'
@@ -728,6 +734,23 @@ export default function Styleguide() {
           Форма пока не отправляется: кнопка проверяет имя и почту и показывает экран «спасибо». Кнопка «Let’s talk» в шапке выше тоже открывает форму.
         </p>
         <LetsTalkDemo />
+      </Section>
+
+      <Section title="Case study parts (Case / Meta item · Result card · Step · Chart · Client quote)">
+        <div className="flex max-w-(--container-page) flex-col gap-8">
+          <CaseMeta items={sampleCase.meta} />
+          <div className="grid gap-5 md:grid-cols-3">
+            {sampleCase.results.map((r) => (
+              <CaseResultCard key={r.label} {...r} />
+            ))}
+          </div>
+          <ol className="flex flex-col gap-7">
+            <CaseStep number="01" {...sampleCase.steps[0]} />
+          </ol>
+          <CaseChart chart={sampleCase.chart} month={site.caseStudy.month} monthShort={site.caseStudy.monthShort} />
+          <InfoTable rows={sampleCase.resultRows} topLine={false} lastLine={false} />
+          <CaseQuote {...sampleCase.quote} />
+        </div>
       </Section>
 
       <Section title="Call request form · попробовать (Contact page)">

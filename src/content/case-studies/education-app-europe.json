@@ -1,0 +1,153 @@
+{
+  "metaTitle": "Case study · Education app — ESEO Marketing",
+  "label": "Case study · Education app",
+  "title": "Organic traffic nearly tripled.\nIn six months.",
+  "summary": "An education app relied on paid installs to find new learners, and search brought almost none. In six months we built organic acquisition around what learners look for and fixed the path from first visit to sign-up.",
+  "meta": [
+    {
+      "label": "Industry",
+      "value": "Education app"
+    },
+    {
+      "label": "Market",
+      "value": "Europe"
+    },
+    {
+      "label": "Channels",
+      "value": "SEO, Google Ads, Meta, TikTok"
+    },
+    {
+      "label": "Duration",
+      "value": "6 months"
+    }
+  ],
+  "results": [
+    {
+      "value": "+33%",
+      "label": "Leads",
+      "caption": "6 months vs. the previous 6 months"
+    },
+    {
+      "value": "+176%",
+      "label": "Organic traffic",
+      "caption": "6 months vs. the previous 6 months"
+    },
+    {
+      "value": "+37%",
+      "label": "Conversion rate",
+      "caption": "6 months vs. the previous 6 months"
+    }
+  ],
+  "cover": "/images/cases/education-app-europe.webp",
+  "coverAlt": "A young woman in headphones studies on a laptop on a sofa at home",
+  "glance": [
+    {
+      "label": "Client",
+      "value": "Under NDA"
+    },
+    {
+      "label": "Industry",
+      "value": "Education app"
+    },
+    {
+      "label": "Product",
+      "value": "Mobile and web app"
+    },
+    {
+      "label": "Channels",
+      "value": "SEO, Google Ads, Meta, TikTok"
+    },
+    {
+      "label": "Timeline",
+      "value": "6 months"
+    },
+    {
+      "label": "Team",
+      "value": "Strategist, SEO lead, paid search and paid social leads"
+    }
+  ],
+  "challenge": [
+    "People search for courses and skills by topic, but the app’s site had only a handful of pages, so it did not appear for those searches. Almost every new learner came from paid campaigns, and the cost of each sign-up kept rising.",
+    "Education has its own rhythm. Demand peaks at the start of the academic year and again in January, and people compare courses for weeks before they sign up, so the first visit rarely ends in a registration.",
+    "Reporting stopped at the install. Nobody could see which keywords and pages led to a sign-up, so budget followed the cheapest clicks."
+  ],
+  "steps": [
+    {
+      "title": "Find the real constraint",
+      "text": "The audit showed that demand existed for every course topic, but the app was not visible for it. The limit was missing search content and a sign-up flow that lost people, not budget."
+    },
+    {
+      "title": "Build a testable plan",
+      "text": "We agreed three measures (leads, organic traffic and conversion rate), set up sign-up tracking across web and app, and planned topic pages, landing page tests and one plan across search, Meta and TikTok."
+    },
+    {
+      "title": "Scale what earns it",
+      "text": "Topics where visitors turned into sign-ups got more content and more budget. Keywords that brought clicks without sign-ups were cut, and the page template that worked was rolled out to every course."
+    }
+  ],
+  "obstacles": [
+    "The first batch of topic pages was written in English and translated for the other markets. The English pages started to rank. The translated ones did not, because learners in each country search for the same course in different words.",
+    "We stopped translating and redid the keyword research market by market with native-language writers. It cost about a month, and it is the reason organic growth came late and then steeply."
+  ],
+  "chart": {
+    "title": "Leads and organic traffic over six months",
+    "about": "TEMPORARY: only the end numbers are real. The monthly values in between are made up to show the shape of the curve — replace them with the client's monthly data.",
+    "ticks": [
+      100,
+      150,
+      200,
+      250,
+      300
+    ],
+    "series": [
+      {
+        "name": "Leads",
+        "tone": "strong",
+        "values": [
+          100,
+          104.6,
+          109.9,
+          118.2,
+          125.1,
+          133
+        ],
+        "result": "+33%"
+      },
+      {
+        "name": "Organic traffic",
+        "tone": "light",
+        "values": [
+          100,
+          112.3,
+          145.8,
+          182.7,
+          235.5,
+          276
+        ],
+        "result": "+176%"
+      }
+    ],
+    "note": "Index: month 1 = 100."
+  },
+  "outcome": "Over six months leads grew by 33%, organic traffic by 176% and conversion rate by 37%. Organic traffic nearly tripled because the app now ranks for the topics learners search for, and sign-up tracking showed for the first time which of them turn search into learners.",
+  "resultRows": [
+    {
+      "label": "Leads",
+      "value": "+33%"
+    },
+    {
+      "label": "Organic traffic",
+      "value": "+176%"
+    },
+    {
+      "label": "Conversion rate",
+      "value": "+37%"
+    }
+  ],
+  "quote": {
+    "text": "“We needed one team across Google, Meta and TikTok, on the web and in the app. ESEO ran it as a single plan, and we could finally see what each channel brings in.”",
+    "name": "Head of Marketing",
+    "role": "Company under NDA",
+    "initials": "HM"
+  }
+}

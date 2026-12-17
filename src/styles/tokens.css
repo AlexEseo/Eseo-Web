@@ -110,6 +110,17 @@
   --text-header-32: clamp(1.5rem, 1.3143rem + 0.762vw, 2rem);         /* 24 → 32 */
   --text-header-32--line-height: 1.15;
   --text-header-32--letter-spacing: -0.02em;
+  --text-header-28: clamp(1.5rem, 1.4071rem + 0.381vw, 1.75rem);      /* 24 → 28: section titles inside case studies and articles */
+  --text-header-28--line-height: 1.2857;  /* 36 on 28 */
+  --text-header-28--letter-spacing: -0.02em;
+  /* Long reading text (case studies, blog articles). Figma "typo/article/*". */
+  --text-article-22: clamp(1.125rem, 1.0321rem + 0.381vw, 1.375rem);  /* 18 → 22: client quote */
+  --text-article-22--line-height: 1.4545; /* 32 on 22 */
+  --text-article-22--letter-spacing: -0.02em;
+  --text-article-20: clamp(1.125rem, 1.0786rem + 0.19vw, 1.25rem);    /* 18 → 20: summary under a page title */
+  --text-article-20--line-height: 1.6;    /* 32 on 20 */
+  --text-article-18: clamp(1rem, 0.9536rem + 0.19vw, 1.125rem);       /* 16 → 18: paragraphs */
+  --text-article-18--line-height: 1.5556; /* 28 on 18 */
   --text-header-24: clamp(1.25rem, 1.1571rem + 0.381vw, 1.5rem);      /* 20 → 24 */
   --text-header-24--line-height: 1.15;
   --text-header-20: clamp(1.125rem, 1.0786rem + 0.19vw, 1.25rem);     /* 18 → 20 */
@@ -174,6 +185,16 @@
   /* Header height (73: 32 content + 2×20 padding + 1 line). Links to a block (/#case-studies) stop this far
      below the top of the screen, so the sticky header does not cover the block's title → scroll-mt-header */
   --spacing-header: 4.5625rem;
+  /* Case study chart: plot height from Figma (168) → h-chart-plot */
+  --spacing-chart-plot: 10.5rem;
+  /* Case study chart: column of grid values on the left (Figma: labels in the left 32) → w-chart-axis */
+  --spacing-chart-axis: 2rem;
+  /* Case study step: column with the step number (Figma "Case / Step": 32) → w-step-number */
+  --spacing-step-number: 2rem;
+  /* Case study cover photo: 1120 × 440 on desktop (Figma); taller on phones so the photo is not a thin strip → aspect-case-cover */
+  --aspect-case-cover: 1120 / 440;
+  --aspect-case-cover-sm: 4 / 3;
+
   /* 404 and "Request received" pages: full screen height minus the header → min-h-not-found */
   --spacing-not-found: calc(100svh - var(--spacing-header));
   /* Info row label column on Legal pages from Figma: 224 → w-info-label */
@@ -223,6 +244,8 @@
   --container-faq: 45rem;          /* FAQ list, from Figma: 720 */
   --container-document: 45rem;     /* Privacy / Legal text column, from Figma: 720 */
   --container-not-found: 35rem;    /* 404 message block, from Figma: 560 */
+  --container-case-intro: 55rem;   /* Case study title and summary width, from Figma: 880 */
+  --container-case-aside: 20rem;   /* Case study "At a glance" column, from Figma: 320 */
   --container-modal: 31.25rem;   /* Let's talk modal width on desktop, from Figma: 500 */
   --container-roadmap-heading: 12.5rem; /* Roadmap heading width on desktop, from Figma: 200 */
 
