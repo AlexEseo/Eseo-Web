@@ -4,6 +4,7 @@
 // On every screen the strip runs to the screen edges (Figma); the first card starts at the content column.
 // The slider itself (scrolling, arrows, dots) is the shared CardSlider — the same one the testimonials use.
 // It has a start and an end (no endless loop): the arrows become inactive at the ends.
+// It opens on the second card, so the first one peeks in on the left, like the testimonials.
 // Props:
 //   posts:    list of { slug, title, excerpt, date, author?, cover, coverAlt } (site.json → insights.posts);
 //             without an author the small line shows only the date
@@ -22,6 +23,7 @@ function PostSlider({ posts, labels, more, postHref, allHref, className }) {
     <CardSlider
       labels={labels}
       arrowTone="brand"
+      start={1}
       // -mb-2: the dots have a taller invisible click area; this keeps the visible gaps as in Figma
       className={cn('-mb-2 gap-6 md:gap-10', className)}
       trackClassName="-mx-5 scroll-px-5 gap-3 px-5 md:-mx-10 md:scroll-px-10 md:gap-5 md:px-10 lg:-mx-bleed lg:scroll-px-bleed lg:px-bleed"
