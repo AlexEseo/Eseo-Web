@@ -1,20 +1,19 @@
 // PageShell: what every page shares — Header, Footer (with the site menu) and the "Let's talk" form, plus the chosen currency.
 // It also switches on Motion animations in the light mode (LazyMotion), so the site stays small.
+// The animation part downloads together with the rest of the page: texts fade in with it,
+// so loading it later only made them appear later.
 // Home, Privacy, Legal and 404 all use it, so the header, footer and form behave the same everywhere.
 // Props:
 //   footer:   false hides the footer (404 page, as in Figma)
 //   children: a function that gets { openTalk, currency, setCurrency } and returns the page content,
 //             e.g. {({ openTalk }) => <Hero onCta={openTalk} />}
 import { useState } from 'react'
-import { LazyMotion } from 'motion/react'
+import { LazyMotion, domAnimation } from 'motion/react'
 import site from '@/content/site.json'
 import { Footer } from '@/components/sections/Footer'
 import { Header } from '@/components/sections/Header'
 import { LetsTalk } from '@/components/sections/LetsTalk'
 import { currentPath, liveNav } from '@/lib/pages'
-
-// The animation part of Motion loads in a separate small file right after the page starts.
-const loadMotionFeatures = () => import('@/lib/motion-features').then((m) => m.default)
 
 function PageShell({ footer = true, children }) {
   const [currency, setCurrency] = useState(site.defaultCurrency)
@@ -32,7 +31,7 @@ function PageShell({ footer = true, children }) {
   }
 
   return (
-    <LazyMotion features={loadMotionFeatures} strict>
+    <LazyMotion features={domAnimation} strict>
       <Header {...chrome} onCta={openTalk} />
       <main className="overflow-x-clip">{children({ openTalk, currency, setCurrency })}</main>
       {footer && <Footer {...chrome} />}

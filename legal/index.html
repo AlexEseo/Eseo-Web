@@ -8,6 +8,8 @@
   </head>
   <body>
     <div id="root" data-page="legal"></div>
+    <!-- Speed: this page's own code starts downloading together with the main file, not after it. -->
+    <script type="module" src="/src/pages/DocumentPage.jsx"></script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
