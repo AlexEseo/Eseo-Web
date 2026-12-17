@@ -1,10 +1,13 @@
 // Header: top bar of the site. Figma "Header" (desktop) and "Header / mobile" (Menu=Closed / Menu=Open).
-// Desktop: logo left; currency pill, thin line and "Let's talk" button right.
+// Desktop: logo left; the site menu (Figma layer "Nav") in the middle; currency pill, thin line and "Let's talk" button right.
 // Phone: logo and a round menu button; the menu opens as a panel over the page (the page does not move)
-// with currency, a wide button and links. A tap outside the panel or Esc closes it.
+// with currency, a wide button and links (email, Privacy Policy, Legal Notice — as in Figma "Menu=Open";
+// the site menu is not in the phone panel in Figma, on phones it is in the footer). A tap outside the panel or Esc closes it.
 // Stays on top of the page while scrolling.
 // Props:
-//   text:       site.header + site.footer + site.brand (from site.json): cta, currencyLabel, menuOpen, menuClose, email, links, logoAlt
+//   text:       site.header + site.footer + site.brand (from site.json): cta, currencyLabel, navLabel, menuOpen, menuClose, email, links, logoAlt
+//   nav:        menu links [{ label, href }] (site.json → nav; PageShell passes only the pages that exist). No links — no menu.
+//   current:    address of the open page; its menu link is blue
 //   currencies: site.currencies; currency / onCurrencyChange: the chosen currency (shared with the footer and the Planner)
 //   onCta:      what "Let's talk" does (opens the form)
 //   defaultOpen: true shows the phone menu open and in place, not over the page (for /styleguide)
@@ -16,9 +19,10 @@ import { Button } from '@/components/ui/button'
 import { CurrencySelect } from '@/components/ui/currency-select'
 import { Divider } from '@/components/ui/divider'
 import { Logo } from '@/components/ui/logo'
+import { NavLinks } from '@/components/ui/nav-links'
 import { cn } from '@/lib/utils'
 
-function Header({ text, currencies, currency, onCurrencyChange, onCta, defaultOpen = false, className }) {
+function Header({ text, nav, current, currencies, currency, onCurrencyChange, onCta, defaultOpen = false, className }) {
   const [open, setOpen] = useState(defaultOpen)
 
   // Esc closes the phone menu.
@@ -42,8 +46,9 @@ function Header({ text, currencies, currency, onCurrencyChange, onCta, defaultOp
     <header data-slot="header" className={cn('sticky top-0 z-40 bg-gray-0', className)}>
       {/* Desktop */}
       <div className="hidden px-10 py-5 md:block lg:px-20">
-        <div className="mx-auto flex max-w-(--container-page) items-center justify-between gap-8">
+        <div className="mx-auto flex max-w-(--container-page) items-center justify-between gap-4 lg:gap-8">
           <Logo alt={text.logoAlt} />
+          <NavLinks links={nav} current={current} aria-label={text.navLabel} />
           <div className="flex items-center gap-4">
             {currencyPicker}
             <span aria-hidden="true" className="self-stretch border-l border-gray-200" />

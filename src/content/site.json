@@ -132,12 +132,32 @@
   ],
   "defaultCurrency": "EUR",
   "header": {
+    "navLabel": "Main menu",
     "cta": "Let’s talk ↗",
     "currencyLabel": "Currency",
     "menuOpen": "Open menu",
     "menuClose": "Close menu"
   },
+  "nav": [
+    {
+      "label": "Case studies",
+      "href": "/case-studies"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Insights",
+      "href": "/insights"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
   "footer": {
+    "footerNavLabel": "Footer menu",
     "copyright": "© 2026 ESEO LIMITED",
     "email": "info@eseoads.com",
     "links": [
