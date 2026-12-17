@@ -24,6 +24,7 @@ const single = [
   { path: '/', name: 'home', title: site.meta.title, source: 'src/App.jsx', file: 'index.html' },
   { path: '/about', name: 'about', title: site.about.metaTitle, source: 'src/pages/About.jsx' },
   { path: '/contact', name: 'contact', title: site.contact.metaTitle, source: 'src/pages/Contact.jsx' },
+  { path: '/insights', name: 'blog', title: site.blog.metaTitle, source: 'src/pages/Blog.jsx' },
   { path: '/success', name: 'success', title: site.success.metaTitle, source: 'src/pages/Success.jsx' },
   { path: '/privacy', name: 'privacy', title: site.privacy.metaTitle, source: 'src/pages/DocumentPage.jsx' },
   { path: '/legal', name: 'legal', title: site.legal.metaTitle, source: 'src/pages/DocumentPage.jsx' },

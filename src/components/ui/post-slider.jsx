@@ -5,7 +5,8 @@
 // The slider itself (scrolling, arrows, dots) is the shared CardSlider — the same one the testimonials use.
 // It has a start and an end (no endless loop): the arrows become inactive at the ends.
 // Props:
-//   posts:    list of { slug, title, excerpt, date, author, cover, coverAlt } (site.json → insights.posts)
+//   posts:    list of { slug, title, excerpt, date, author?, cover, coverAlt } (site.json → insights.posts);
+//             without an author the small line shows only the date
 //   labels:   { previous, next, goTo } — texts for screen readers
 //   more:     { title, button } — texts of the last tile ("More on the blog", "Read all")
 //   postHref: function (post) → address of the post page; allHref: address of the blog page.
@@ -35,7 +36,7 @@ function PostSlider({ posts, labels, more, postHref, allHref, className }) {
           coverAlt={post.coverAlt}
           title={post.title}
           excerpt={post.excerpt}
-          meta={`${post.date} · ${post.author}`}
+          meta={post.author ? `${post.date} · ${post.author}` : post.date}
           href={postHref?.(post)}
           className="w-full"
         />

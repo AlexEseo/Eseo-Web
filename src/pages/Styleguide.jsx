@@ -35,7 +35,9 @@ import { CaseCard } from '@/components/ui/case-card'
 import { CaseSlider } from '@/components/ui/case-slider'
 import { SliderArrow } from '@/components/ui/slider-arrow'
 import { CaseStudyCard } from '@/components/ui/case-study-card'
+import { BlogCard } from '@/components/ui/blog-card'
 import { PostCard } from '@/components/ui/post-card'
+import { PostRow } from '@/components/ui/post-row'
 import { PostSlider } from '@/components/ui/post-slider'
 import { LinkButton } from '@/components/ui/link-button'
 import { useState } from 'react'
@@ -703,7 +705,29 @@ export default function Styleguide() {
         <p className="text-body-14 text-gray-600">
           Тот же слайдер, что у отзывов, но с началом и концом: на краях стрелка гаснет. На компьютере три карточки, на планшете две, на телефоне лента уходит за край экрана.
         </p>
-        <PostSlider posts={site.insights.posts} labels={site.insights} more={{ title: site.insights.moreTitle, button: site.insights.readAll }} />
+        <PostSlider posts={site.insights.posts.slice(0, site.insights.sliderCount)} labels={site.insights} more={{ title: site.insights.moreTitle, button: site.insights.readAll }} />
+      </Section>
+
+      <Section title="Blog page parts · Blog card · Post row">
+        <p className="text-body-14 text-gray-600">
+          Карточки страницы блога (/insights). Большая карточка — самая новая статья; на компьютере её фото по высоте равно двум карточкам справа.
+          На телефоне ряды списка без короткого описания, дата под заголовком. Пока страниц статей нет, карточки не нажимаются.
+        </p>
+        <div className="grid gap-6 md:grid-cols-2">
+          <div className="flex flex-col gap-2">
+            <BlogCard post={site.insights.posts[0]} featured />
+            <Token>Blog card · featured</Token>
+          </div>
+          <div className="flex flex-col gap-2">
+            <BlogCard post={site.insights.posts[1]} href="#post" />
+            <Token>Blog card · со ссылкой (href): при наведении заголовок синеет</Token>
+          </div>
+        </div>
+        <ul className="border-t border-gray-200">
+          <PostRow post={site.insights.posts[3]} />
+          <PostRow post={site.insights.posts[4]} href="#post" />
+        </ul>
+        <Token>Post row · без ссылки и со ссылкой (наведите на второй)</Token>
       </Section>
 
       <Section title="Roadmap">
