@@ -14,6 +14,8 @@
 //   children:        the cards, one child per slide (each needs a "key")
 //   labels:          { previous, next, goTo } — texts for screen readers (from site.json)
 //   loop:            true = endless loop
+//   start:           not loop: the card the strip opens on (0 = first). 1 opens on the second card, so the first
+//                    one peeks in on the left, like the testimonials (the left arrow can bring it back)
 //   arrowTone:       "default" | "brand" — chevron colour of the arrows (see SliderArrow)
 //   trackClassName:  gap between cards, how far the strip runs into the section side padding, edge fade
 //   slideClassName:  width of one slide
@@ -27,7 +29,7 @@ import { cn } from '@/lib/utils'
 const LOOP_COPIES = [0, 1, 2] // middle copy (1) is the real one, the other two let the loop continue
 const SINGLE_COPY = [1]
 
-function CardSlider({ children, labels, loop = false, arrowTone = 'default', trackClassName, slideClassName, arrowClassName, className }) {
+function CardSlider({ children, labels, loop = false, start = 0, arrowTone = 'default', trackClassName, slideClassName, arrowClassName, className }) {
   const slides = Children.toArray(children)
   const count = slides.length
   const scroller = useRef(null)
@@ -79,6 +81,8 @@ function CardSlider({ children, labels, loop = false, arrowTone = 'default', tra
 
   useLayoutEffect(() => {
     const sync = loop ? recenter : measure
+    // Open on the "start" card, without animation (only when the page opens; resizing keeps the current place).
+    if (!loop && start && scroller.current) scroller.current.scrollLeft = start * step()
     sync()
     window.addEventListener('resize', sync)
     return () => {
