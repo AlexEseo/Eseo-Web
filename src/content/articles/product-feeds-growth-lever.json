@@ -1,0 +1,152 @@
+{
+  "readTime": "3 min read",
+  "lede": "In shopping campaigns there are no keywords to choose. The product feed is the targeting. Most retailers treat it as a technical export, and leave growth on the table.",
+  "cover": "/images/blog/article/product-feeds-growth-lever.webp",
+  "coverAlt": "A person packs a parcel next to an open laptop",
+  "takeaways": [
+    "The feed decides which searches your products appear for. Titles matter most.",
+    "Google allows up to 150 characters in a title. The first words carry the weight.",
+    "Custom labels let you steer budget by margin, season or stock, not only by category.",
+    "Fix disapprovals and missing attributes first. Hidden products cannot sell."
+  ],
+  "sections": [
+    {
+      "title": "The feed is the targeting",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In a text search campaign you pick the queries you want to appear for. In shopping campaigns you cannot. The platform reads your product data and decides which searches each product matches. A vague title or a missing attribute means the product is shown for the wrong searches, or not shown at all."
+        },
+        {
+          "type": "p",
+          "text": "That makes the feed one of the few places in a modern, heavily automated account where a person can still change the outcome directly."
+        }
+      ]
+    },
+    {
+      "title": "Titles do most of the work",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google’s Merchant Center documentation describes the title as one of the most prominent parts of an ad or listing, and says a specific and accurate title helps show the product to the right customers. The limit is 150 characters, but only the beginning is visible in most placements, so order matters."
+        },
+        {
+          "type": "p",
+          "text": "For clothing and accessories Google itself suggests a simple pattern: brand, then product type, then the attributes that matter."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Before",
+            "After"
+          ],
+          "rows": [
+            [
+              "Classic Tee",
+              "Northwind Men’s Organic Cotton T-Shirt, Navy, Size M"
+            ],
+            [
+              "Runner 2",
+              "Northwind Runner 2 Women’s Trail Running Shoes, Grey, EU 39"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The names above are invented for illustration. The principle holds for any catalogue: say what the product is in the words a customer would type, and put colour, size and material in the title as well as in their own attributes. Use the same colour names as on the product page."
+        }
+      ]
+    },
+    {
+      "title": "Attributes that are worth the effort",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Product identifiers such as GTIN, where they exist. They let the platform match your product to the right searches and comparisons.",
+            "Product type, with your own category path. It helps both matching and your reporting.",
+            "Images. A clean main image on a plain background, plus additional angles.",
+            "Price and availability that match the page exactly. Mismatches lead to disapprovals.",
+            "Variant details: colour, size, material, age group and gender for apparel."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Custom labels: steering by margin",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The platform optimises for the conversion value you report, which is usually revenue. It does not know that one product earns 60% margin and another 15%. Custom labels are free-form fields in the feed that let you group products any way you like and give each group its own campaign or target."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Label",
+            "Example values",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Margin",
+              "High, medium, low",
+              "Higher targets for high-margin products"
+            ],
+            [
+              "Season",
+              "Core, summer, winter, sale",
+              "Move budget as the season changes"
+            ],
+            [
+              "Performance",
+              "Bestseller, steady, untested",
+              "Give new products a chance to be seen"
+            ],
+            [
+              "Stock",
+              "Deep, low, clearance",
+              "Stop pushing what will sell out"
+            ]
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "If your campaigns cannot tell a high-margin product from a low-margin one, they will happily sell the wrong thing."
+        }
+      ]
+    },
+    {
+      "title": "Where to start",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Open the diagnostics in Merchant Center and fix disapproved and limited products.",
+            "Rewrite titles for the top 20% of products by revenue.",
+            "Fill in missing identifiers and variant attributes.",
+            "Add one custom label for margin and split campaigns by it.",
+            "Review search terms monthly and feed what you learn back into titles."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "None of this needs new budget. It is unglamorous work on a spreadsheet, which is exactly why competitors tend not to do it."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Merchant Center Help: Product data specification",
+      "href": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+      "label": "Google Merchant Center Help: Title and structured title",
+      "href": "https://support.google.com/merchants/answer/6324415"
+    },
+    {
+      "label": "Google Merchant Center Help: Apparel and accessories guidance",
+      "href": "https://support.google.com/merchants/answer/7348545"
+    }
+  ]
+}

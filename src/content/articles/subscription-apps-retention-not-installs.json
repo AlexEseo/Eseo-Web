@@ -1,0 +1,173 @@
+{
+  "readTime": "4 min read",
+  "lede": "An install costs money. A subscriber who stays earns it back. Campaigns tuned for the first will rarely deliver the second, and the fix starts with the event you send to the ad platforms.",
+  "cover": "/images/blog/article/subscription-apps-retention-not-installs.webp",
+  "coverAlt": "A woman films a dancer with her phone",
+  "takeaways": [
+    "Installs are cheap to buy and tell you little. Optimise for the event closest to retained revenue.",
+    "Most trials start on day one, so onboarding is part of acquisition.",
+    "Longer trials convert better at the median in RevenueCat’s data, but check your own.",
+    "Judge campaigns by cost per retained subscriber, and accept that the answer arrives late."
+  ],
+  "sections": [
+    {
+      "title": "The install trap",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ad platforms deliver what you ask for. Ask for installs and they will find the people most likely to tap “Get”, who are often the least likely to pay. Cost per install falls, the dashboard looks healthy, and revenue does not follow."
+        },
+        {
+          "type": "p",
+          "text": "A subscription app earns its money over months. The useful question is not what an install costs, but what it costs to get someone who is still paying after the second or third renewal."
+        }
+      ]
+    },
+    {
+      "title": "Which event to optimise for",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Move the optimisation event as far down the funnel as volume allows. The platforms need a steady flow of events to learn from, so there is a trade-off between quality of signal and quantity."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Event",
+            "Signal quality",
+            "Volume",
+            "When to use"
+          ],
+          "rows": [
+            [
+              "Install",
+              "Low",
+              "High",
+              "Only at launch, briefly"
+            ],
+            [
+              "Registration",
+              "Low to medium",
+              "High",
+              "When trials are too rare to learn from"
+            ],
+            [
+              "Trial start",
+              "Medium",
+              "Medium",
+              "The usual working choice"
+            ],
+            [
+              "First payment",
+              "High",
+              "Low",
+              "When volume allows it"
+            ],
+            [
+              "Renewal",
+              "Highest",
+              "Very low",
+              "For reporting, rarely for optimisation"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Many teams settle on trial start for optimisation and judge campaigns later on paid conversion and renewal. Where the app has enough payers, sending the purchase event with its value lets the platform aim for revenue directly."
+        }
+      ]
+    },
+    {
+      "title": "Privacy limits the view",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On iPhones, apps have to ask permission before tracking a person across other companies’ apps and sites, and most people decline. The platforms therefore receive delayed and aggregated data for a large part of the audience. Campaign reports for iOS are estimates built on a partial view."
+        },
+        {
+          "type": "p",
+          "text": "The practical consequence: do not manage iOS campaigns on daily platform numbers. Use your own subscription data as the reference, compare it with spend by week and by country, and expect the two views to disagree."
+        }
+      ]
+    },
+    {
+      "title": "Onboarding is part of acquisition",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "RevenueCat, which processes subscriptions for a large share of the app market, reported in its 2025 State of Subscription Apps that about 80% of trial starts happen on the same day a person first opens the app. If the first session does not lead to a trial, later sessions rarely will."
+        },
+        {
+          "type": "p",
+          "text": "So the first few screens carry as much weight as the ad. Three things are worth testing before spending more on media."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "When the paywall appears: before the product is shown, after a first moment of value, or both.",
+            "How many steps come before it, and whether each one earns its place.",
+            "What the paywall says: the outcome the person gets, the price, and how to cancel."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trial length and paywalls",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The same company’s 2026 report found that trials of 17 to 32 days converted to paid at a median of 42.5%, against 25.5% for trials shorter than four days. It also found that apps with a hard paywall, where content is locked until a trial or purchase begins, converted downloads to paying users several times better than freemium apps."
+        },
+        {
+          "type": "p",
+          "text": "These are medians across thousands of apps in many categories. They are a reason to test, not a rule to copy. A longer trial delays revenue and the moment you learn whether a campaign worked."
+        },
+        {
+          "type": "quote",
+          "text": "The ad gets the install. The first five minutes decide whether it was worth paying for."
+        }
+      ]
+    },
+    {
+      "title": "How to judge a campaign",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Group users by the week they installed and the campaign that brought them.",
+            "Track each group through trial start, first payment and first renewal.",
+            "Calculate cost per paying subscriber and cost per renewed subscriber for each group.",
+            "Compare with the margin a subscriber brings over the first six or twelve months."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This means waiting. A campaign that started this week cannot be fully judged for a month or more. Agree that delay with finance in advance, and use early signals such as trial rate and day-seven activity as a guide in the meantime, not as the verdict."
+        }
+      ]
+    },
+    {
+      "title": "What changes when you switch",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Moving from installs to a deeper event usually looks bad at first. Volume falls and cost per install rises, because the platform is now looking for a rarer kind of person. Give it several weeks and judge on the cost of subscribers who stay. Teams that switch back in the second week never find out."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "RevenueCat: State of Subscription Apps 2025",
+      "href": "https://www.revenuecat.com/state-of-subscription-apps-2025/"
+    },
+    {
+      "label": "RevenueCat: Subscription app trends and benchmarks for 2026",
+      "href": "https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026"
+    },
+    {
+      "label": "RevenueCat: Free trial length",
+      "href": "https://www.revenuecat.com/blog/growth/free-trial-length"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "readTime": "5 min read",
+  "lede": "Revenue tells you how much came in. Contribution after media tells you how much was left once the product was made, shipped and advertised. Here is how to build that view for each channel.",
+  "cover": "/images/blog/article/contribution-after-media-by-channel.webp",
+  "coverAlt": "Laptops, a clipboard and printed charts on a white desk, seen from above",
+  "takeaways": [
+    "Contribution after media is what is left of a sale after product, delivery and marketing costs. Finance teams in e-commerce usually call it CM3.",
+    "A channel with a high ROAS can still lose money if it sells discounted or low-margin products.",
+    "The margin before marketing sets the most you can pay to win an order.",
+    "Read the number per channel once a month, and confirm big budget moves with a test."
+  ],
+  "sections": [
+    {
+      "title": "What the number is",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Contribution after media starts from net revenue: what the customer paid, minus tax, discounts and refunds. From there costs come off in layers. Finance teams in e-commerce usually name the layers CM1, CM2 and CM3."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "CM1 is net revenue minus the cost of the product, including inbound freight.",
+            "CM2 is CM1 minus the cost of getting the order to the customer: picking, packing, shipping, payment fees and expected returns.",
+            "CM3 is CM2 minus marketing. This is contribution after media."
+          ]
+        },
+        {
+          "type": "formula",
+          "text": "Contribution after media = net revenue − product cost − order costs − marketing"
+        },
+        {
+          "type": "p",
+          "text": "One warning before you compare your numbers with anyone else’s: the labels are not standard. Some companies put advertising into CM2 and keep CM3 for a fully loaded view. Check what sits in each layer before you benchmark."
+        }
+      ]
+    },
+    {
+      "title": "One order, layer by layer",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Admetrics, an analytics company, walks through a 100-euro order placed in Germany. The distance between the first line and the last is the reason gross margin is a poor guide to marketing decisions."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Line",
+            "Amount",
+            "Share of net revenue"
+          ],
+          "rows": [
+            [
+              "Customer pays",
+              "€100.00",
+              ""
+            ],
+            [
+              "Net revenue, after 19% VAT",
+              "€84.03",
+              "100%"
+            ],
+            [
+              "CM1, after product cost",
+              "€52.03",
+              "62%"
+            ],
+            [
+              "CM2, after fulfilment, fees and returns",
+              "€38.03",
+              "45%"
+            ],
+            [
+              "CM3, after €20 of ad spend",
+              "€18.03",
+              "21%"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "On paper the product earns 62%. Delivery, payment fees and returns bring that down to 45%, and advertising leaves 21% to pay for everything else in the business: salaries, rent, software and profit."
+        }
+      ]
+    },
+    {
+      "title": "Why ROAS ranks channels wrongly",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ROAS only knows revenue and spend. It has no idea what was sold, at what price or how much of it came back. Take one month for a retailer with two paid channels. Paid social brings 300,000 in net revenue on 90,000 of spend. Paid search brings 200,000 on 40,000."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Paid social sells mostly discounted lines, with 35% left before marketing. That is 105,000. After media, 15,000.",
+            "Paid search sells full-price lines, with 50% left before marketing. That is 100,000. After media, 60,000."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "By ROAS, search is ahead by half: 5.0 against 3.3. By contribution after media it is ahead four times over, on less than half the spend."
+        },
+        {
+          "type": "p",
+          "text": "Admetrics shows the same effect with three campaigns that each spent 10,000 euros. The discounted bundle had the best ROAS, 4.0, and was the only one that lost money after marketing. The full-price bestseller had the worst ROAS, 2.5, and earned the most."
+        },
+        {
+          "type": "quote",
+          "text": "Rank by revenue and you scale the discount. Rank by contribution and you scale the profit."
+        }
+      ]
+    },
+    {
+      "title": "The ceiling on what you can pay",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The layer before marketing is useful on its own, because it sets the limit. If an order leaves 38 euros after product and delivery costs, 38 euros is the most you can spend to win it without losing money on the first purchase. Paying more only makes sense if your own data shows the customer comes back."
+        },
+        {
+          "type": "formula",
+          "text": "Break-even ROAS = 1 ÷ margin before marketing",
+          "note": "At a 45% margin before marketing, break-even ROAS is about 2.2. Below that, each order loses money."
+        },
+        {
+          "type": "p",
+          "text": "Two details matter when you apply this. Platform ROAS is often reported on revenue that still includes VAT, so convert it to net first. And discounts cut deeper than they look, because the price falls while the cost of the product and the parcel stays the same. In an Admetrics example, a 20% discount takes contribution after media from 16 euros per order to 40 cents."
+        }
+      ]
+    },
+    {
+      "title": "Getting the inputs right",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Use net revenue, not gross. Returns and discounts differ sharply between channels.",
+            "Apply margin by product or category, not one average for the whole business.",
+            "Decide once how to assign revenue to channels and keep the rule fixed, so months stay comparable.",
+            "Count all variable marketing cost, including agency fees and creator payments, if you want the number finance will recognise.",
+            "Keep sales channels with different economics apart. Marketplaces and wholesale carry their own fees and should not be blended with your own shop."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What a healthy number looks like",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Benchmarks exist, but treat them as orientation. Eightx, a finance firm that works with online brands, reports median margins before marketing of 38% in apparel, 50% in beauty and 55% in supplements across its own portfolio of 35 brands. Contribution after media typically sits 10 to 25 points lower, and the firm describes roughly 17% to 25% as the range in which a direct-to-consumer brand can scale."
+        },
+        {
+          "type": "p",
+          "text": "That is one firm’s client base, not a market study. Your own trend over twelve months says more than any outside range."
+        }
+      ]
+    },
+    {
+      "title": "What to do with the result",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Channels with strong contribution after media have room to grow. Raise spend in steps and watch whether the next tranche earns as much as the last. Channels with weak or negative contribution need a closer look before a cut: check whether they bring new customers who buy again later at better margins."
+        },
+        {
+          "type": "p",
+          "text": "Review the view monthly. Weekly numbers swing with promotions and stock, and decisions made on them tend to be reversed a few weeks later."
+        }
+      ]
+    },
+    {
+      "title": "Where it stops being useful",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The view depends on how revenue is assigned to channels, and no attribution rule is exact. Treat small differences between channels as noise. When a decision involves real money, confirm it with a holdout test before moving the budget."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Admetrics: Contribution margin for ecommerce: CM1–CM3",
+      "href": "https://www.admetrics.io/post/contribution-margin"
+    },
+    {
+      "label": "Eightx: Contribution margin",
+      "href": "https://eightx.co/contribution-margin"
+    },
+    {
+      "label": "Human: Ecommerce contribution margin",
+      "href": "https://human.marketing/blog/ecommerce-contribution-margin"
+    },
+    {
+      "label": "Polar Analytics: Contribution margin formula for ecommerce",
+      "href": "https://www.polaranalytics.com/post/contribution-margin-formula-for-ecommerce-how-to-calculate-it"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "readTime": "4 min read",
+  "lede": "A brand with fifty branches does not have one local search problem. It has fifty, plus the problem of keeping them consistent. Treating pages, profiles and reviews as one system makes it manageable.",
+  "cover": "/images/blog/article/local-seo-multi-location-brands.webp",
+  "coverAlt": "The front of a small shop on a street",
+  "takeaways": [
+    "Google ranks local results on relevance, distance and prominence. You control two of the three.",
+    "Every location needs its own profile and its own page, with real local detail.",
+    "Consistency of name, address, phone and hours across the web is tedious and decisive.",
+    "Reviews count toward ranking. Ask for them, and answer them."
+  ],
+  "sections": [
+    {
+      "title": "How local ranking works",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When someone searches for “dentist near me” or “bike repair Rotterdam”, Google shows a map with a few businesses. Its own help pages say those results are based mainly on three things."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Factor",
+            "What it means",
+            "What you can do"
+          ],
+          "rows": [
+            [
+              "Relevance",
+              "How well the profile matches the search",
+              "Complete, accurate categories and details"
+            ],
+            [
+              "Distance",
+              "How far the business is from the searcher",
+              "Nothing, except be listed correctly"
+            ],
+            [
+              "Prominence",
+              "How well known the business is",
+              "Reviews, links, mentions, a strong website"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Google also states plainly that there is no way to request or pay for a better local ranking. Which leaves the unglamorous work of being accurate and complete everywhere."
+        }
+      ]
+    },
+    {
+      "title": "One profile per location",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Each branch needs its own Google Business Profile, verified and owned by a central company account, not by a local manager’s personal email. Then it needs to be filled in properly."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "The exact name, with no added keywords.",
+            "The most specific primary category available, the same across all branches.",
+            "Opening hours, including holidays, kept up to date.",
+            "A local phone number that reaches that branch.",
+            "Photos of that location, not stock images of the brand.",
+            "Services or products offered there, if they differ."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "One page per location",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The profile should link to a page about that branch, not to the homepage. This is where multi-location sites most often fall short: fifty pages that are identical except for the city name. Search engines treat them as near-duplicates and visitors learn nothing."
+        },
+        {
+          "type": "p",
+          "text": "A useful location page carries things only that branch can say: the address with directions and parking, the team, the services available there, local reviews, opening hours and a map. It is more work than a template. It is also what makes the page worth ranking."
+        }
+      ]
+    },
+    {
+      "title": "Consistency across the web",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google builds its picture of prominence partly from what it finds elsewhere: directories, maps, news articles, links. If a branch appears with three different phone numbers and an old address, that picture is blurred."
+        },
+        {
+          "type": "p",
+          "text": "Keep one master list of every location with its exact name, address, phone and hours, and make every listing match it. When a branch moves or changes hours, the list changes first and everything else follows."
+        },
+        {
+          "type": "quote",
+          "text": "Local SEO for fifty branches is mostly a data management problem with a marketing result."
+        }
+      ]
+    },
+    {
+      "title": "Reviews",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google says that review count and review score factor into local ranking. They also decide whether someone picks you over the business listed next to you."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Ask every satisfied customer, at a moment that suits them: a follow-up message with a direct link works best.",
+            "Reply to every review, good and bad, in a human voice.",
+            "Pass recurring complaints to operations. They are free research.",
+            "Never buy reviews or offer rewards for them. It breaks the rules and it shows."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Measuring it by location",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Report per branch, not in total: profile views, calls, direction requests, clicks to the website and, where you can connect it, bookings or sales. A league table of locations quickly shows which ones need attention, and which managers are doing something the others could copy."
+        },
+        {
+          "type": "p",
+          "text": "Pair it with paid search by location. Where organic visibility is strong, paid budgets can be lighter. Where a new branch has no reviews yet, ads can cover the gap while it builds them."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Business Profile Help: How to improve your local ranking on Google",
+      "href": "https://support.google.com/business/answer/7091"
+    },
+    {
+      "label": "BrightLocal: Understanding Google’s local search algorithm and local ranking factors",
+      "href": "https://www.brightlocal.com/learn/google-local-algorithm/"
+    },
+    {
+      "label": "Search Engine Land: Google documents Google My Business local ranking factors",
+      "href": "https://searchengineland.com/google-documents-google-business-local-ranking-factors-246428"
+    }
+  ]
+}

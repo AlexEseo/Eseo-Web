@@ -1,0 +1,153 @@
+{
+  "readTime": "3 min read",
+  "lede": "A single growth number is a promise nobody can keep. Three scenarios with their assumptions written down are less impressive in a slide and far more useful in a year.",
+  "cover": "/images/blog/article/forecasting-growth-with-scenarios.webp",
+  "coverAlt": "A man presents charts on a whiteboard",
+  "takeaways": [
+    "A forecast is a set of assumptions. Show them, and the number becomes discussable.",
+    "Build three cases: cautious, expected and strong, each from the same few inputs.",
+    "Include what you will do if the cautious case starts coming true.",
+    "Compare forecast with actual every month and adjust the assumptions, not just the total."
+  ],
+  "sections": [
+    {
+      "title": "Why one number fails",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "“We will grow revenue by 40%” invites two bad outcomes. If the result is 25%, a good year is recorded as a failure. If it is 55%, nobody learns why. In both cases the conversation is about the gap, not about what caused it."
+        },
+        {
+          "type": "p",
+          "text": "The honest position is that marketing results depend on things that can be estimated but not known: what a click will cost next autumn, how a new page will convert, whether customers will come back."
+        }
+      ]
+    },
+    {
+      "title": "Start from the inputs",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every acquisition forecast rests on a handful of figures. Write them down first."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Media spend by channel.",
+            "Cost per click or per thousand impressions.",
+            "Conversion rate from visit to order or lead.",
+            "Average order value or deal size.",
+            "Repeat purchase or renewal rate.",
+            "Margin before marketing."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "For each one, take last year’s actual value and ask how far it could reasonably move in either direction. That range, not a guess at the total, is the raw material of the forecast."
+        }
+      ]
+    },
+    {
+      "title": "Three cases",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Input",
+            "Cautious",
+            "Expected",
+            "Strong"
+          ],
+          "rows": [
+            [
+              "Cost per click",
+              "Rises 15%",
+              "Rises 5%",
+              "Flat"
+            ],
+            [
+              "Conversion rate",
+              "Flat",
+              "Up 10%",
+              "Up 20%"
+            ],
+            [
+              "Average order",
+              "Flat",
+              "Up 3%",
+              "Up 5%"
+            ],
+            [
+              "Repeat rate",
+              "Flat",
+              "Up 2 points",
+              "Up 4 points"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The figures above are placeholders to show the format. What matters is that each case is internally consistent and built from the same inputs, so anyone can see why the totals differ. The cautious case is not a disaster. It is what happens if the things you are trying to improve do not improve."
+        }
+      ]
+    },
+    {
+      "title": "Presenting it",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Show the three totals side by side, then one slide with the assumptions. Say which you think is most likely and why. Then say which assumption you are least sure of. That is usually the one worth testing early in the year."
+        },
+        {
+          "type": "quote",
+          "text": "A forecast you can be wrong about in an interesting way is worth more than one you were told to hit."
+        }
+      ]
+    },
+    {
+      "title": "Triggers and plans",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Scenarios become useful when each one comes with a decision attached."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "If cost per click runs above the cautious line for a month, shift budget to the channels with room, and review bids.",
+            "If conversion is tracking the strong case, release the reserve budget.",
+            "If repeat rate falls, pause acquisition growth and look at retention first.",
+            "If nothing is clear by mid-year, rerun the forecast with six months of actuals."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The monthly check",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Each month, put actual results next to the three cases and mark which case each input is following. Totals can be on plan for the wrong reasons: lower costs hiding weaker conversion, for example. Tracking the inputs shows that. Tracking only the total does not."
+        },
+        {
+          "type": "p",
+          "text": "Over a year this builds something more valuable than an accurate forecast: a record of which assumptions your team tends to get wrong, and by how much."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify: Marketing efficiency ratio",
+      "href": "https://www.shopify.com/blog/marketing-efficiency-ratio"
+    },
+    {
+      "label": "Eightx: Contribution margin",
+      "href": "https://eightx.co/contribution-margin"
+    },
+    {
+      "label": "MIT Sloan Management Review: The marketing audit comes of age",
+      "href": "https://sloanreview.mit.edu/article/the-marketing-audit-comes-of-age"
+    }
+  ]
+}

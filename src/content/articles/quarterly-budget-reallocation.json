@@ -1,0 +1,132 @@
+{
+  "readTime": "3 min read",
+  "lede": "Budgets drift. A channel gets money because it got money last quarter. One page and one meeting, four times a year, is enough to stop that.",
+  "cover": "/images/blog/article/quarterly-budget-reallocation.webp",
+  "coverAlt": "A laptop showing bar and pie charts next to a tablet",
+  "takeaways": [
+    "Review the split between channels once a quarter, on one page.",
+    "Move money only when the evidence clears a bar agreed in advance.",
+    "Move in steps of 10 to 20%, never all at once.",
+    "Write down what you decided and why. Next quarter starts from that note."
+  ],
+  "sections": [
+    {
+      "title": "Why quarterly",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Weekly is too often. A week of data is mostly noise, and channels that are constantly reshuffled never settle. Yearly is too rare. A channel can stop earning its budget in March and keep receiving it until December. A quarter is long enough to see a real pattern and short enough to act on it."
+        }
+      ]
+    },
+    {
+      "title": "The one-page review",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Put every channel on a single page with the same columns. If it does not fit on one page, it is too detailed for this meeting."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Column",
+            "What it shows"
+          ],
+          "rows": [
+            [
+              "Spend and share of budget",
+              "Where the money went"
+            ],
+            [
+              "Contribution after media",
+              "What the channel earned after its own costs"
+            ],
+            [
+              "New-customer cost",
+              "What growth costs here"
+            ],
+            [
+              "Trend against last quarter",
+              "Whether it is improving or fading"
+            ],
+            [
+              "Evidence",
+              "Test result, or “attribution only”"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The last column matters most. A channel whose numbers come only from its own platform’s reporting has weaker evidence than one where a holdout test showed what it adds. The page should make that difference visible."
+        }
+      ]
+    },
+    {
+      "title": "When to move money",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Agree the bar before the meeting, so the decision is not made by whoever argues best."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Increase when a channel has beaten its target for the full quarter and a test supports the result.",
+            "Hold when results are on target, or when they changed sharply and you do not yet know why.",
+            "Decrease when a channel has missed for two consecutive quarters, or a test showed it adds little.",
+            "Never move budget on one good or bad month."
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "Attribution suggests where to look. A test decides whether to move the money."
+        }
+      ]
+    },
+    {
+      "title": "How much to move",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Shift 10 to 20% of a channel’s budget at a time. Returns fall as spend rises, so a channel that performs well at one level may be only average at double that. Small steps let you see where the curve bends. They also keep a wrong call cheap."
+        },
+        {
+          "type": "p",
+          "text": "Keep a small reserve, around a tenth of the total, unallocated for tests. Without it, every experiment has to be funded by taking money from something that works, and experiments stop happening."
+        }
+      ]
+    },
+    {
+      "title": "After the meeting",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Record each decision in one line: channel, change, reason, evidence.",
+            "Name the test that will run next quarter and what it should settle.",
+            "Send the page to finance the same day.",
+            "Open the next review by reading last quarter’s note."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That last step is what turns a meeting into a routine. Most teams are good at deciding and poor at checking whether the decision was right."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Search Engine Land: Attribution vs. incrementality: why you need both",
+      "href": "https://searchengineland.com/attribution-vs-incrementality-both-483741"
+    },
+    {
+      "label": "Admetrics: Contribution margin for ecommerce",
+      "href": "https://www.admetrics.io/post/contribution-margin"
+    },
+    {
+      "label": "Google Meridian: Types of experiments",
+      "href": "https://developers.google.com/meridian/geox/types-of-experiments"
+    }
+  ]
+}

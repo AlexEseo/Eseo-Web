@@ -1,0 +1,130 @@
+{
+  "readTime": "3 min read",
+  "lede": "A weekly efficiency number is useful for spotting trouble early. It is also an invitation to panic about nothing. Three habits keep it useful.",
+  "cover": "/images/blog/article/reporting-mer-weekly.webp",
+  "coverAlt": "A laptop screen showing a line chart",
+  "takeaways": [
+    "One week of MER is mostly noise. Read it as a trailing four-week average.",
+    "Set a band around the target. Inside the band, do nothing.",
+    "Before reacting, check the calendar: promotions, stock, pay days, holidays.",
+    "Act on two weeks outside the band, not one."
+  ],
+  "sections": [
+    {
+      "title": "Why the weekly number jumps",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MER is total revenue divided by total marketing spend. Both halves move for reasons that have nothing to do with how well campaigns are running. A promotion lifts revenue. A late invoice shifts spend into the wrong week. Orders placed on a Sunday are advertised for on a Thursday."
+        },
+        {
+          "type": "p",
+          "text": "The definition itself varies between companies, as AdExchanger has pointed out: some count only paid media, others add agency fees and salaries. Whatever you choose, keep it identical every week, or the trend means nothing."
+        }
+      ]
+    },
+    {
+      "title": "Use a trailing average",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Report two lines: the week on its own, and the average of the last four weeks. The single week shows what just happened. The average shows where things are heading. Decisions belong to the second line."
+        },
+        {
+          "type": "formula",
+          "text": "Trailing MER = revenue of the last 4 weeks ÷ spend of the last 4 weeks",
+          "note": "Add up the four weeks first, then divide. Averaging four separate ratios gives a different, less reliable figure."
+        }
+      ]
+    },
+    {
+      "title": "Set a band, not a line",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A single target line guarantees that the number is “off target” half the time. A band reflects how the metric really behaves."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Zone",
+            "Example at a target of 5.0",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Above the band",
+              "Over 5.5",
+              "Check whether you are under-spending"
+            ],
+            [
+              "Inside the band",
+              "4.5 to 5.5",
+              "Nothing. This is normal variation"
+            ],
+            [
+              "Below the band",
+              "Under 4.5",
+              "Check the calendar, then wait a week"
+            ],
+            [
+              "Below for two weeks",
+              "Under 4.5 twice",
+              "Review channels and act"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Set the width from your own history. Look at the last year of weekly figures and choose a range that contains most ordinary weeks. A rising MER deserves a look too: it can mean there is room to spend more."
+        }
+      ]
+    },
+    {
+      "title": "Check the calendar first",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Was there a sale, a launch or an email campaign?",
+            "Did something sell out or come back into stock?",
+            "Did a holiday or pay day fall in the week?",
+            "Did a price or delivery charge change?",
+            "Did spend move between weeks because of billing?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If the answer to any of these is yes, the dip or spike probably has its explanation. Note it on the report so that next year’s reader understands the same week."
+        },
+        {
+          "type": "quote",
+          "text": "The purpose of a weekly report is to make you look, not to make you act."
+        }
+      ]
+    },
+    {
+      "title": "What goes in the weekly note",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Keep it to five lines: the week’s MER, the trailing average, where both sit against the band, anything unusual in the calendar, and what, if anything, will change. Most weeks the last line should read “no change”. That is a sign the system is working."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AdExchanger: Why you should know (and use) the marketing efficiency ratio metric",
+      "href": "https://www.adexchanger.com/adexplainer/why-you-should-know-and-use-the-marketing-efficiency-ratio-metric/"
+    },
+    {
+      "label": "Shopify: Marketing efficiency ratio",
+      "href": "https://www.shopify.com/blog/marketing-efficiency-ratio"
+    },
+    {
+      "label": "Funnel: Marketing efficiency ratio",
+      "href": "https://funnel.io/blog/marketing-efficiency-ratio"
+    }
+  ]
+}

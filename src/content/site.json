@@ -765,6 +765,25 @@
     "firstCount": 9,
     "step": 9
   },
+  "article": {
+    "back": "All articles",
+    "backHref": "/insights",
+    "toc": "In this article",
+    "takeaways": "Key takeaways",
+    "sources": "Sources",
+    "keepReading": "Keep reading.",
+    "keepCount": 3,
+    "newsletter": {
+      "title": "Get new articles by email",
+      "description": "One short email when a new piece on measurement, media or unit economics is out.",
+      "label": "Work email",
+      "placeholder": "you@company.com",
+      "submit": "Subscribe",
+      "note": "No spam. Unsubscribe in one click.",
+      "emailSubject": "Newsletter signup from the blog",
+      "success": "Thanks, you’re subscribed. The next article will arrive in your inbox."
+    }
+  },
   "closing": {
     "label": "Let’s find your next move",
     "title": "Bring the growth question.\nLet’s build the plan.",

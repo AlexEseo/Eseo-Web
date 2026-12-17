@@ -1,0 +1,146 @@
+{
+  "readTime": "4 min read",
+  "lede": "The first video that works on TikTok is good news and a trap. Raise the budget on it alone and results fade within days. Scaling means turning one winner into a supply line.",
+  "cover": "/images/blog/article/scaling-tiktok-after-first-winner.webp",
+  "coverAlt": "A person films with a phone mounted on a tripod",
+  "takeaways": [
+    "A winning video wears out quickly on TikTok. Plan for that from the first day.",
+    "Scale the idea, not the file: new hooks, new faces, new edits of the same concept.",
+    "Raise budgets in steps and watch cost per result, not views.",
+    "Keep a weekly production rhythm. Running out of fresh creative is the usual reason scaling stops."
+  ],
+  "sections": [
+    {
+      "title": "Why the first winner fades",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TikTok shows content to people who have not seen it before and judges it fast. An ad that holds attention gets more delivery. Once the people most likely to respond have seen it, the same video meets a colder audience, watch time drops, and the system gives it less."
+        },
+        {
+          "type": "p",
+          "text": "TikTok uses the term creative fatigue for this and has studied it with the research firm System1. Its guidance to advertisers is consistent: keep a steady supply of new creative, and refresh at least weekly. Search Engine Land describes the same thing from the buyer’s side: frequency creeps up, the hook rate drops, and you are back at the drawing board."
+        }
+      ]
+    },
+    {
+      "title": "Scale the idea, not the file",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When a video works, ask what about it worked. Usually it is one of three things: the opening seconds, the person on screen or the argument. Then make more of that."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Keep",
+            "Change",
+            "Example"
+          ],
+          "rows": [
+            [
+              "The argument",
+              "The hook",
+              "Same benefit, opened with a question instead of a claim"
+            ],
+            [
+              "The hook",
+              "The person",
+              "Same first line, three different creators"
+            ],
+            [
+              "The person",
+              "The setting or format",
+              "Same creator, at home, outdoors, as a reply to a comment"
+            ],
+            [
+              "Everything",
+              "The length",
+              "A 9-second cut and a 30-second cut"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ten variations of a proven idea will outperform ten unrelated new ideas, and they cost far less to make. Lo-fi usually beats polished here. A phone, daylight and a clear first sentence are enough."
+        }
+      ]
+    },
+    {
+      "title": "Raising the budget",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Increase in steps of 20 to 30% every few days, not in one jump.",
+            "Watch cost per purchase or lead. Views and likes will keep looking good long after the ad has stopped selling.",
+            "Add new variations to the same ad group as you raise spend, so there is always something fresh to deliver.",
+            "Retire a video when its cost has been above target for several days running. Do not wait for it to recover."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "TikTok offers automation that rotates creative for you, pausing videos that show fatigue within their first days and swapping in new ones. It helps, but it can only rotate what you give it."
+        }
+      ]
+    },
+    {
+      "title": "The production rhythm",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Scaling on TikTok is limited by creative supply more than by budget. The teams that keep growing treat production as a weekly routine."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Monday: review last week’s ads. Note which hooks held attention and which lost it.",
+            "Midweek: brief five to ten variations of the best idea, plus one or two new concepts.",
+            "Friday: new videos go live in the testing group.",
+            "Winners move into the main campaigns. The rest are stopped."
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "On TikTok the question is never “how long will this ad last?” It is “what do we launch next week?”"
+        }
+      ]
+    },
+    {
+      "title": "Working with creators",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Creators who already make content in your category are the fastest source of variation. Brief the argument and the first line, then leave the delivery to them. Ask for raw footage as well as the finished video, so your team can cut new openings later without another shoot."
+        }
+      ]
+    },
+    {
+      "title": "Knowing when it is saturated",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If new variations of the same idea stop working one after another, the idea itself is spent with that audience. That is the moment to bring forward one of the new concepts from testing, and the reason to keep testing new concepts even while the current one is still winning."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "TikTok Business Help Center: Creative best practices for performance ads",
+      "href": "https://ads.tiktok.com/resources/help/article/creative-best-practices"
+    },
+    {
+      "label": "TikTok for Business: Creative effectiveness and creative fatigue",
+      "href": "https://ads.tiktok.com/business/en/blog/creative-effectiveness"
+    },
+    {
+      "label": "TikTok Business Help Center: Smart Creative",
+      "href": "https://ads.tiktok.com/help/article?aid=9529"
+    },
+    {
+      "label": "Search Engine Land: TikTok ad creative has a shorter shelf life",
+      "href": "https://searchengineland.com/tiktok-ad-creative-short-shelf-life-472363"
+    }
+  ]
+}

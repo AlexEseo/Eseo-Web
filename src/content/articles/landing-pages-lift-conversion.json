@@ -1,0 +1,124 @@
+{
+  "readTime": "3 min read",
+  "lede": "When conversion is low the instinct is to redesign the page. Three cheaper checks, done in the right order, usually find the problem first.",
+  "cover": "/images/blog/article/landing-pages-lift-conversion.webp",
+  "coverAlt": "A page wireframe sketched in a notebook next to a phone",
+  "takeaways": [
+    "Check message match first, speed second, form length third. Each is cheaper than a redesign.",
+    "In a study of 37 brands, a 0.1 second gain in mobile speed lifted retail conversions by 8.4%.",
+    "Every field you remove from a form is a decision the visitor no longer has to make.",
+    "Change one thing at a time, or you will not know what worked."
+  ],
+  "sections": [
+    {
+      "title": "Why not just redesign",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A redesign takes months, changes everything at once and makes it impossible to say which change helped. Meanwhile the page keeps losing visitors for reasons that are often simple: it does not say what the ad promised, it loads slowly on a phone, or it asks for too much too soon."
+        },
+        {
+          "type": "p",
+          "text": "The three checks below are ordered by cost. Start at the top and stop when conversion moves."
+        }
+      ]
+    },
+    {
+      "title": "1. Message match",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The visitor clicked an ad that made a specific promise. The first screen of the page has to repeat it, in nearly the same words. If the ad says “payroll software for restaurants” and the page opens with “the all-in-one HR platform”, a share of visitors assume they are in the wrong place and leave."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "The headline echoes the ad or the search query.",
+            "The image shows the product or result the ad mentioned.",
+            "The main button says what happens next: “Get a quote”, not “Submit”.",
+            "One page per promise. Ten ad groups pointing at one generic page is the most common cause of poor conversion we see."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2. Load time",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Speed is the least visible problem, because the people who suffer from it have already gone. The clearest numbers come from Milliseconds Make Millions, a study commissioned by Google and carried out by Deloitte and the consultancy 55. It followed 37 brand sites in Europe and the United States across more than 30 million visits."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sector",
+            "Effect of a 0.1 second mobile speed gain"
+          ],
+          "rows": [
+            [
+              "Retail",
+              "Conversions up 8.4%, spend per customer up 9.2%"
+            ],
+            [
+              "Travel",
+              "Conversions up 10.1%"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A tenth of a second is small. Most landing pages can gain far more than that from three fixes: compress and resize images, remove scripts nobody uses any more, and load the content at the top of the page before everything else. Test on a mid-range phone over mobile data, not on the office connection."
+        }
+      ]
+    },
+    {
+      "title": "3. Form length",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Each field is a small cost to the visitor. Ask only for what you need to take the next step, and collect the rest later."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Remove fields the sales team does not use in its first reply.",
+            "Replace free-text boxes with a short list of choices where you can.",
+            "Split a long form into two steps, with the easy questions first.",
+            "Say what happens after the form is sent, and how soon."
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "The best form is the shortest one your sales team can work with."
+        }
+      ]
+    },
+    {
+      "title": "How to test the changes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Make one change, run it against the old version for at least two weeks, and judge it on completed leads or orders, not on clicks. If traffic is too low for a split test, compare the four weeks before with the four weeks after and be cautious about small differences."
+        },
+        {
+          "type": "p",
+          "text": "Only when all three checks are done and conversion is still weak is it time to question the offer itself, or the design."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "web.dev: Milliseconds make millions",
+      "href": "https://web.dev/case-studies/milliseconds-make-millions"
+    },
+    {
+      "label": "Deloitte: Milliseconds Make Millions",
+      "href": "https://www.deloitte.com/ie/en/services/consulting/research/milliseconds-make-millions.html"
+    },
+    {
+      "label": "The Drum: Report finds faster site speed increases revenue for brands",
+      "href": "https://www.thedrum.com/member-content/milliseconds-make-millions-report-finds-faster-site-speed-increases-revenue-brands"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "readTime": "5 min read",
+  "lede": "A diagnostic is a fixed piece of work with one job: find what is limiting growth before anyone changes the media plan. This is what happens in each of the six weeks and what you hold at the end.",
+  "cover": "/images/blog/article/six-week-growth-diagnostic.webp",
+  "coverAlt": "Two colleagues arrange sticky notes on a whiteboard while teammates work behind them",
+  "takeaways": [
+    "A diagnostic looks for the constraint (demand, conversion or measurement) before anyone touches the media plan.",
+    "Six weeks, three stages: diagnose, design, decide.",
+    "It only works if it is independent of whoever runs the campaigns.",
+    "The output is a decision and a prioritised roadmap, not a deck of observations."
+  ],
+  "sections": [
+    {
+      "title": "Why start with a diagnostic",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Most growth problems look like media problems from the outside. Costs rise, results flatten, and the first instinct is to change channels or agencies. In practice the limit usually sits in one of three places: demand, conversion or measurement. Each needs a different fix, and spending more on media solves only the first."
+        },
+        {
+          "type": "p",
+          "text": "The idea is older than digital marketing. A well-known article in MIT Sloan Management Review, first published in 1977, argued that marketing deserves the same kind of review that accounting gets, and named four qualities that make such a review worth having."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Comprehensive: it looks at the whole picture, not one channel or function.",
+            "Systematic: it follows an ordered sequence of steps, not a round of informal interviews.",
+            "Independent: it is run by someone outside the team being reviewed.",
+            "Periodic: it happens regularly, ideally while things are going well, not only after something breaks."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Those four still mark the difference between a diagnostic and a sales pitch. We add a fifth: it has to end in a decision."
+        }
+      ]
+    },
+    {
+      "title": "Three places growth gets stuck",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Constraint",
+            "What it looks like",
+            "What fixes it"
+          ],
+          "rows": [
+            [
+              "Demand",
+              "Costs rise as spend grows. The same audiences keep seeing the same ads.",
+              "New audiences, channels and creative"
+            ],
+            [
+              "Conversion",
+              "Traffic is healthy, but too few visitors become customers.",
+              "Landing pages, the offer, checkout or lead flow"
+            ],
+            [
+              "Measurement",
+              "Platforms report success that finance cannot find in revenue.",
+              "Tracking, attribution rules and testing"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Most accounts have a little of all three. The work is to find which one is binding right now, because fixing the other two first changes nothing."
+        }
+      ]
+    },
+    {
+      "title": "The six weeks at a glance",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Stage",
+            "Weeks",
+            "What happens",
+            "What you get"
+          ],
+          "rows": [
+            [
+              "Diagnose",
+              "1–2",
+              "Agree the business questions and audit the evidence",
+              "Account and measurement review"
+            ],
+            [
+              "Design",
+              "3–4",
+              "Define measurement and prioritise experiments",
+              "Experiment roadmap"
+            ],
+            [
+              "Decide",
+              "5–6",
+              "Review the roadmap with marketing and finance",
+              "Executive readout and next steps"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Weeks 1–2: Diagnose",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We start by agreeing the business questions with marketing and finance. Not “how do we lower CPA”, but “can we add new customers at a cost the margin supports”. Then we audit the evidence against those questions. This is what we ask for:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Read access to ad accounts, analytics and the product or CRM data that defines a customer.",
+            "Revenue, margin and media spend from finance, ideally for the last twelve months.",
+            "The current measurement setup: events, attribution settings and any tests already run.",
+            "Creative and landing pages that were in market over the last quarter."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A large part of these two weeks goes into checking whether the numbers can be trusted at all. Ad platforms count conversions by their own rules, with different windows and different dates, so their totals rarely match the order system. Until that gap is understood, every conclusion about channels rests on sand."
+        },
+        {
+          "type": "p",
+          "text": "The Sloan article makes a point here that still holds. Gathering data is most of the work in any audit, and the people being audited should not be the only source. Customers are often the most useful one."
+        }
+      ]
+    },
+    {
+      "title": "Weeks 3–4: Design",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "With the constraint identified, we define how success will be measured and who owns each number. Every channel gets a role, an agreed success measure and a clear threshold for further investment."
+        },
+        {
+          "type": "p",
+          "text": "Where a question cannot be settled from existing data, the roadmap includes a test built to settle it. Google’s documentation for its geo-experiment tooling describes three basic designs, and between them they cover most cases."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Holdback: launch something new in some regions and keep it out of others, to see what it adds.",
+            "Go-dark: switch an existing campaign off in some regions, to see what would be lost without it.",
+            "Heavy-up: raise spend in some regions, to see what more budget would return."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The findings become a prioritised experiment roadmap. Each experiment states the hypothesis, the budget it needs, how long it runs and what result would justify scaling it."
+        }
+      ]
+    },
+    {
+      "title": "Weeks 5–6: Decide",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The last two weeks are about the decision. We review the roadmap with marketing and finance in the same room, test the assumptions behind it and agree the next investment. The readout contains:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "An account and measurement review: what can and cannot be trusted in current reporting.",
+            "A channel and creative audit, with findings ranked by commercial impact.",
+            "The prioritised experiment roadmap.",
+            "An executive summary with recommended next steps and the budget they imply."
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "The value of an audit is rarely the document. It is the argument management has about it, and what changes afterwards."
+        }
+      ]
+    },
+    {
+      "title": "What happens after",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The roadmap is yours. Some teams run it in-house, some bring us in to deliver it, some use it to brief their current agency. The diagnostic is useful in all three cases, because the hard part, agreeing what the constraint is and how to measure progress, is already done."
+        },
+        {
+          "type": "p",
+          "text": "Whichever route you take, plan to repeat the exercise. A diagnostic describes the constraint at one moment. Once it is fixed, another takes its place."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "MIT Sloan Management Review: The marketing audit comes of age",
+      "href": "https://sloanreview.mit.edu/article/the-marketing-audit-comes-of-age"
+    },
+    {
+      "label": "Google Meridian: Types of experiments",
+      "href": "https://developers.google.com/meridian/geox/types-of-experiments"
+    },
+    {
+      "label": "Search Engine Land: How ad platforms count and report conversions differently",
+      "href": "https://searchengineland.com/how-ad-platforms-count-report-conversions-differently-482530"
+    }
+  ]
+}

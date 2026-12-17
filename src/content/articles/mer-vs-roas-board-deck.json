@@ -1,0 +1,224 @@
+{
+  "readTime": "6 min read",
+  "lede": "ROAS shows how a campaign looks inside one ad platform. MER shows what all marketing did to revenue. Finance needs the second; the media team needs both.",
+  "cover": "/images/blog/article/mer-vs-roas-board-deck.webp",
+  "coverAlt": "A presenter points at printed charts while colleagues listen around a meeting table",
+  "takeaways": [
+    "ROAS is a platform’s own account of its own ads. MER is total revenue divided by total marketing spend.",
+    "Platform ROAS figures overlap, so their sum is usually larger than what the business actually sold.",
+    "MER is the number for budget size and board reporting. ROAS is the number for day-to-day decisions inside a channel.",
+    "Neither proves that marketing caused the sales. Incrementality tests do."
+  ],
+  "sections": [
+    {
+      "title": "What each number measures",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ROAS (return on ad spend) is the revenue a platform attributes to its own ads, divided by what you spent on that platform. Each platform counts it with its own attribution window and its own rules, so two platforms can both be right by their own logic and still disagree with your books."
+        },
+        {
+          "type": "formula",
+          "text": "ROAS = revenue the platform attributes to its ads ÷ spend on that platform"
+        },
+        {
+          "type": "p",
+          "text": "MER (marketing efficiency ratio) is total revenue divided by total marketing spend across every channel. You will also see it called blended ROAS. It does not depend on attribution, because both numbers come from finance systems: revenue from the ledger, spend from invoices."
+        },
+        {
+          "type": "formula",
+          "text": "MER = total revenue ÷ total marketing spend",
+          "note": "Example: 1,000,000 in revenue on 200,000 of spend gives a MER of 5.0, or 5 of revenue for every 1 spent."
+        },
+        {
+          "type": "p",
+          "text": "In that same month Meta might report a ROAS of 4.2 and Google 6.8. Neither platform number is wrong. They answer a narrower question."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "ROAS",
+            "MER"
+          ],
+          "rows": [
+            [
+              "Scope",
+              "One platform, campaign or ad",
+              "The whole marketing budget"
+            ],
+            [
+              "Where revenue comes from",
+              "The platform’s own attribution",
+              "Finance: orders or the ledger"
+            ],
+            [
+              "Depends on attribution",
+              "Yes",
+              "No"
+            ],
+            [
+              "How fast it moves",
+              "Daily",
+              "Weekly or monthly"
+            ],
+            [
+              "Best for",
+              "Comparing campaigns and creatives",
+              "Setting the budget and reporting upward"
+            ],
+            [
+              "Weak spot",
+              "Overlap and self-reporting",
+              "Cannot say which channel worked"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why platform numbers never add up",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Anyone who runs paid media has seen it. Add up the conversions each platform reports and the total is larger than the number of orders in the shop system. Search Engine Land describes a typical month: Google Ads claims 400 conversions, Meta 250, Microsoft another 60, and the business recorded fewer than that. The cause is not fraud. Each platform counts by its own rules."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Different windows. By default Meta credits a purchase within seven days of a click or one day of a view, while Google Ads looks back thirty days from a click. One order can sit inside both windows.",
+            "Views as well as clicks. On search platforms a person generally has to click the ad. On social platforms an ad that was only shown can still receive credit.",
+            "Different dates. Ad platforms tend to book a conversion on the day of the click. Analytics tools and CRMs book it on the day of the purchase.",
+            "Modelled conversions. Where consent banners and browser restrictions hide part of the journey, platforms estimate what they cannot see. Your order system never contains that estimate."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "There is also a plain commercial point: the company selling the ads is the one measuring whether they worked. Haus, a measurement firm, describes it this way. Every platform sees only its own slice of the customer journey, and tends to conclude that its slice deserves the credit."
+        }
+      ]
+    },
+    {
+      "title": "Where ROAS misleads",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Several platforms claim the same order, so channel ROAS adds up to more revenue than the business booked.",
+            "Returning customers and branded search make the ratio look strong for sales that would have happened anyway.",
+            "View-through and long click windows credit ads that were shown but did little.",
+            "A campaign can raise its ROAS simply by spending less and reaching only people who were already about to buy."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "None of this makes ROAS useless. Inside one platform, with one set of rules, it is still the fastest way to compare two campaigns or two creatives."
+        }
+      ]
+    },
+    {
+      "title": "Where MER falls short",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MER cannot tell you which channel to cut. It moves slowly and can hide a weak campaign behind a strong one. Use it to set the size of the budget, and channel-level tests to decide where the budget goes."
+        },
+        {
+          "type": "p",
+          "text": "The definition is not standard either. AdExchanger notes that some brands divide revenue by paid media only, while others add agency fees, salaries and measurement tools to the spend side. Both are legitimate, but the two versions cannot be compared. Pick one, write it down and keep it fixed."
+        },
+        {
+          "type": "p",
+          "text": "And MER moves with things marketing did not do. A price change, a stock problem, a seasonal peak or a viral moment will shift it even if every campaign ran exactly as before. Read it next to those events, and look at a trailing four-week average before reacting to a single week."
+        },
+        {
+          "type": "quote",
+          "text": "MER tells you whether the whole machine is efficient. It cannot tell you which part to fix."
+        }
+      ]
+    },
+    {
+      "title": "How the two work together",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Treat MER as the constraint and ROAS as the steering wheel. Finance and marketing agree on a MER target that protects margin. Inside that target the media team is free to move money between campaigns, using platform ROAS to decide where."
+        },
+        {
+          "type": "p",
+          "text": "When the two disagree, trust the ledger. If platform ROAS is rising while MER is flat or falling, the platforms are taking credit for revenue that was coming anyway. The furniture brand James & James made MER its internal north-star metric for exactly this reason: its platform ROAS looked strong, its CMO told an AdExchanger conference, but the bottom line did not match."
+        },
+        {
+          "type": "p",
+          "text": "For decisions that move real money, add a third tool: an incrementality test. Attribution asks which touchpoints should get credit for a sale. Incrementality asks whether the marketing caused sales that would not have happened without it. The simplest version is a geo holdout: pause a channel in a few comparable regions, keep it running everywhere else and compare the two."
+        }
+      ]
+    },
+    {
+      "title": "What a good MER looks like",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "There is no universal benchmark, and published ranges mostly describe the businesses that published them. The honest way to set a target is to work back from margin."
+        },
+        {
+          "type": "p",
+          "text": "Say 45% of net revenue is left after product, shipping and payment costs. Marketing can then take at most 45% of revenue before each sale loses money. That is a break-even MER of about 2.2."
+        },
+        {
+          "type": "formula",
+          "text": "Break-even MER = 1 ÷ margin before marketing",
+          "note": "At a 45% margin: 1 ÷ 0.45 ≈ 2.2. Add the overhead and profit you need to cover, and the target rises from there."
+        },
+        {
+          "type": "p",
+          "text": "This is why the same MER can be healthy for one company and dangerous for another. A software business with an 85% margin and a retailer with 35% should not share a target."
+        }
+      ]
+    },
+    {
+      "title": "What to put in the board deck",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "MER against the target agreed with finance.",
+            "Contribution after media: net revenue times contribution margin, minus media spend.",
+            "New-customer CAC, shown separately from blended CAC.",
+            "One line on what was tested this quarter and what changed in the budget because of it."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Leave channel ROAS in the appendix. The board needs to know whether marketing is earning its budget, and that is a question only the blended numbers can answer."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Search Engine Land: How ad platforms count and report conversions differently",
+      "href": "https://searchengineland.com/how-ad-platforms-count-report-conversions-differently-482530"
+    },
+    {
+      "label": "Search Engine Land: Why your Google Ads, GA4 and CRM numbers never match",
+      "href": "https://searchengineland.com/google-ads-ga4-crm-numbers-never-match-476978"
+    },
+    {
+      "label": "Search Engine Land: Attribution vs. incrementality: why you need both",
+      "href": "https://searchengineland.com/attribution-vs-incrementality-both-483741"
+    },
+    {
+      "label": "AdExchanger: Why you should know (and use) the marketing efficiency ratio metric",
+      "href": "https://www.adexchanger.com/adexplainer/why-you-should-know-and-use-the-marketing-efficiency-ratio-metric/"
+    },
+    {
+      "label": "Haus: How to reconcile attribution across ad platforms",
+      "href": "https://haus.io/article/how-to-reconcile-attribution-across-ad-platforms"
+    },
+    {
+      "label": "Admetrics: Contribution margin for ecommerce",
+      "href": "https://www.admetrics.io/post/contribution-margin"
+    }
+  ]
+}

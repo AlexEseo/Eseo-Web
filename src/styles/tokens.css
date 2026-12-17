@@ -176,6 +176,8 @@
   --spacing-button-white: 2.75rem;
   /* Field and Select field input height from Figma: 40 → h-field */
   --spacing-field: 2.5rem;
+  /* Newsletter form: the button sits next to the field, below its label (label 18 + gap 8, +1 to centre the 38 button on the 40 field) → mt-field-label */
+  --spacing-field-label: 1.6875rem;
   /* Slider track thickness from Figma: 4 → h-slider-track */
   --spacing-slider-track: 0.25rem;
   /* Currency menu width from Figma: 200 → min-w-currency-menu */
@@ -230,6 +232,12 @@
   --spacing-post-thumb-md: 11rem;
   --spacing-post-thumb-h-md: 7rem;
   --spacing-post-date: 12.5rem;
+  /* Blog article: the "In this article" list stays in view while reading, just under the header → top-toc;
+     a table with 3 or 4 columns scrolls sideways on phones instead of squeezing them: about 144 per column,
+     so the next column peeks in at the edge and shows there is more → min-w-article-table-3 / -4. */
+  --spacing-toc: calc(var(--spacing-header) + 2rem);
+  --spacing-article-table-3: 27rem;
+  --spacing-article-table-4: 36rem;
   /* Case studies slider edge fade: cards fade out in the section side padding instead of being cut off.
      Fade width = section side padding (20 phone, 40 tablet, 80 desktop) → [mask-image:var(--mask-slider-fade)] */
   --slider-fade: 1.25rem;
@@ -255,6 +263,8 @@
   --container-not-found: 35rem;    /* 404 message block, from Figma: 560 */
   --container-case-intro: 55rem;   /* Case study title and summary width, from Figma: 880 */
   --container-case-aside: 20rem;   /* Case study "At a glance" column, from Figma: 320 */
+  --container-article: 42.5rem;    /* Blog article text column, from Figma: 680 */
+  --container-toc: 15rem;          /* Blog article "In this article" column, from Figma: 240 */
   --container-modal: 31.25rem;   /* Let's talk modal width on desktop, from Figma: 500 */
   --container-roadmap-heading: 12.5rem; /* Roadmap heading width on desktop, from Figma: 200 */
 

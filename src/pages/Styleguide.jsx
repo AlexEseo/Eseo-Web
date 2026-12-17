@@ -35,6 +35,12 @@ import { CaseCard } from '@/components/ui/case-card'
 import { CaseSlider } from '@/components/ui/case-slider'
 import { SliderArrow } from '@/components/ui/slider-arrow'
 import { CaseStudyCard } from '@/components/ui/case-study-card'
+import { ArticleFormula } from '@/components/ui/article-formula'
+import { ArticleQuote } from '@/components/ui/article-quote'
+import { ArticleSources } from '@/components/ui/article-sources'
+import { ArticleTable } from '@/components/ui/article-table'
+import { ArticleTakeaways } from '@/components/ui/article-takeaways'
+import { ArticleToc } from '@/components/ui/article-toc'
 import { BlogCard } from '@/components/ui/blog-card'
 import { PostCard } from '@/components/ui/post-card'
 import { PostRow } from '@/components/ui/post-row'
@@ -56,6 +62,8 @@ import { CaseResultCard } from '@/components/ui/case-result-card'
 import { CaseStep } from '@/components/ui/case-step'
 import sampleCase from '@/content/case-studies/fashion-retailer-eu.json'
 import { StatusScreen } from '@/components/sections/StatusScreen'
+import { Newsletter } from '@/components/sections/Newsletter'
+import demoArticle from '@/content/articles/mer-vs-roas-board-deck.json'
 import IconSeo12 from '@/components/icons/IconSeo12'
 import IconTarget from '@/components/icons/IconTarget'
 import IconPercent from '@/components/icons/IconPercent'
@@ -728,6 +736,26 @@ export default function Styleguide() {
           <PostRow post={site.insights.posts[4]} href="#post" />
         </ul>
         <Token>Post row · без ссылки и со ссылкой (наведите на второй)</Token>
+      </Section>
+
+      <Section title="Blog article parts">
+        <p className="text-body-14 text-gray-600">
+          Детали шаблона статьи (/insights/…). Тексты — из файла статьи mer-vs-roas-board-deck.json. Оглавление на сайте видно только на компьютере;
+          здесь подсветка стоит на первом пункте. Форма подписки здесь ничего не отправляет: попробуйте пустую или неверную почту.
+        </p>
+        <div className="flex flex-col gap-8 lg:flex-row">
+          <ArticleToc label={site.article.toc} items={demoArticle.sections.map((s, i) => ({ id: `sg-section-${i}`, title: s.title }))} className="lg:w-(--container-toc) lg:shrink-0" />
+          <div className="flex min-w-0 max-w-(--container-article) flex-1 flex-col gap-6">
+            <ArticleTakeaways label={site.article.takeaways} items={demoArticle.takeaways} />
+            <ArticleFormula text="ROAS = revenue the platform attributes to its ads ÷ spend on that platform" />
+            <ArticleFormula text="MER = total revenue ÷ total marketing spend" note="Example: 1,000,000 in revenue on 200,000 of spend gives a MER of 5.0." />
+            <ArticleTable {...demoArticle.sections[0].blocks.find((b) => b.type === 'table')} />
+            <ArticleQuote text="MER tells you whether the whole machine is efficient. It cannot tell you which part to fix." />
+            <ArticleSources title={site.article.sources} items={demoArticle.sources.slice(0, 3)} />
+          </div>
+        </div>
+        <Newsletter text={site.article.newsletter} form={site.form} send={false} />
+        <Token>Takeaways · Formula (без примера и с примером) · Table · Quote · Sources · Newsletter</Token>
       </Section>
 
       <Section title="Roadmap">

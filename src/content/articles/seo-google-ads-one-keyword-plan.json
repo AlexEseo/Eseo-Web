@@ -1,0 +1,128 @@
+{
+  "readTime": "3 min read",
+  "lede": "In most companies organic and paid search are run by different people with different reports. The customer sees one results page. Planning for that page saves money and wins more of it.",
+  "cover": "/images/blog/article/seo-google-ads-one-keyword-plan.webp",
+  "coverAlt": "A person types on a laptop at a wooden desk, seen over the shoulder",
+  "takeaways": [
+    "Organic and paid compete for the same clicks. Plan them from one list of keywords.",
+    "Every keyword gets one of four roles: organic leads, paid leads, both, or neither.",
+    "Paid search data shows which queries convert, months before SEO can.",
+    "Where you already rank first, test what paid really adds before assuming it."
+  ],
+  "sections": [
+    {
+      "title": "One page, two budgets",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A search results page is one piece of screen. Your ad and your organic listing sit on it together, and the person searching does not care which team produced which. Yet the two are usually planned apart: SEO from a list of topics, paid search from a list of campaigns, each with its own report."
+        },
+        {
+          "type": "p",
+          "text": "The result is predictable. The company pays for clicks on queries where it already ranks first, and has no presence at all on queries where it ranks nowhere. Both problems are invisible as long as the reports stay separate."
+        }
+      ]
+    },
+    {
+      "title": "Four roles for a keyword",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Put every important query in one sheet with four columns: organic position, paid spend, conversions and margin. Then give each a role."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Role",
+            "When it applies",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Organic leads",
+              "You rank in the top three and the page converts",
+              "Reduce or cap paid bids, protect the ranking"
+            ],
+            [
+              "Paid leads",
+              "High intent, but you rank low or not at all",
+              "Bid now, and brief content to close the gap"
+            ],
+            [
+              "Both",
+              "Competitors bid heavily, or the query is worth owning",
+              "Run both, and test what paid adds"
+            ],
+            [
+              "Neither",
+              "Low intent or low margin",
+              "Stop spending, deprioritise content"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What paid can teach SEO",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "SEO is slow. A new page can take months to show whether a topic was worth the effort. Paid search answers the same question in two weeks. Run a small campaign on the queries you are thinking of writing for, and look at which ones produce customers and not just visits."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Queries that convert in paid search go to the top of the content plan.",
+            "Ad headlines with the best click-through rate become page titles and descriptions.",
+            "Search term reports reveal the wording customers use, which is rarely the wording on the website."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What SEO can save paid",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The clearest saving is on queries where you already hold the top organic spot. The best-known evidence comes from eBay. Economists working there switched off brand keyword ads and found that almost all of the lost paid clicks simply arrived through the free listing instead. The ads had no measurable short-term benefit."
+        },
+        {
+          "type": "p",
+          "text": "eBay is an extreme case: one of the most recognised names on the internet. A smaller brand with competitors bidding on its name may see something different. That is the point of testing it on your own account."
+        },
+        {
+          "type": "quote",
+          "text": "The question is never “does this keyword convert?” It is “would we have got this customer anyway?”"
+        }
+      ]
+    },
+    {
+      "title": "How to run it month to month",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "One shared keyword sheet, owned jointly, updated monthly.",
+            "One report that shows paid and organic clicks side by side for each query group.",
+            "A standing test: each quarter, pause paid on one group where organic is strong and measure the difference.",
+            "A rule for new content: nothing is commissioned without paid data on the query, or a clear reason to skip it."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "NBER: Consumer heterogeneity and paid search effectiveness (Blake, Nosko, Tadelis)",
+      "href": "https://www.nber.org/papers/w20171"
+    },
+    {
+      "label": "CEPR: An experiment to estimate the effectiveness of branded search ads",
+      "href": "https://cepr.org/article/effectiveness-branded-search-ads"
+    },
+    {
+      "label": "Berkeley Haas: Study finds paid search ads don’t always pay off",
+      "href": "https://newsroom.haas.berkeley.edu/research/study-finds-paid-search-ads-dont-always-pay-4/"
+    }
+  ]
+}

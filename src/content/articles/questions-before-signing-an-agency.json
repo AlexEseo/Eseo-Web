@@ -1,0 +1,107 @@
+{
+  "readTime": "3 min read",
+  "lede": "Pitches are polished by design. Seven plain questions get past the slides and show how an agency will actually behave once the contract is signed.",
+  "cover": "/images/blog/article/questions-before-signing-an-agency.webp",
+  "coverAlt": "Two people shake hands over a desk with documents",
+  "takeaways": [
+    "Ask who owns the accounts and the data. The answer should be you, in writing.",
+    "Ask who will do the work, by name, and how many other clients they have.",
+    "Ask how results are reported and whether finance could check them.",
+    "Ask how the agency is paid and how you can leave."
+  ],
+  "sections": [
+    {
+      "title": "Why the pitch tells you little",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every agency presents case studies, a process diagram and a senior team. Most of it is true and none of it tells you what the next twelve months will be like. The questions below are dull on purpose. They are about ownership, people, numbers and exits, which is where relationships with agencies usually go wrong."
+        }
+      ]
+    },
+    {
+      "title": "Seven questions",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Who owns the ad accounts, the analytics and the creative files? They should be opened in your company’s name, with the agency added as a user. If the agency owns them, you lose your history the day you leave.",
+            "Who will work on our account each week? Ask for names and roles, and whether the people in the pitch are the people doing the work.",
+            "How many clients does each of those people handle? There is no magic number, but a specialist with twenty accounts cannot think hard about yours.",
+            "What will the monthly report contain, and where do its numbers come from? Look for revenue and margin from your systems, not only platform dashboards.",
+            "How do you decide whether advertising caused a sale? A good answer mentions experiments or holdouts. A weak one mentions only the platforms’ own reporting.",
+            "How are you paid? A percentage of spend rewards spending more. A flat fee or one tied to agreed outcomes aligns better. Neither is wrong, but you should know which pull you are creating.",
+            "What is the notice period, and what happens at handover? Thirty to ninety days is normal. Ask for the handover checklist before you sign."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What good answers sound like",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Topic",
+            "Good sign",
+            "Warning sign"
+          ],
+          "rows": [
+            [
+              "Ownership",
+              "Accounts in your name from day one",
+              "“We run everything through our own account”"
+            ],
+            [
+              "Team",
+              "Named people, realistic workload",
+              "“A dedicated team” with no names"
+            ],
+            [
+              "Reporting",
+              "Your revenue and margin, shared definitions",
+              "Screenshots of platform dashboards"
+            ],
+            [
+              "Measurement",
+              "Tests planned and budgeted",
+              "“The platform tracks all of that”"
+            ],
+            [
+              "Exit",
+              "Short notice, written handover",
+              "Long lock-in, vague about files"
+            ]
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "You are not buying a strategy deck. You are buying the attention of three or four people. Find out who they are."
+        }
+      ]
+    },
+    {
+      "title": "One more thing to check",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ask to speak to a client who left. Agencies choose their references, so current clients will be happy ones. How a relationship ended, and whether the accounts and data were handed over cleanly, tells you more than any testimonial."
+        },
+        {
+          "type": "p",
+          "text": "None of these questions is hostile. A good agency will have ready answers and will usually ask you some back: who signs off budgets, who owns the numbers on your side, how quickly you can approve creative. That exchange is a better predictor of the working relationship than the pitch."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "MIT Sloan Management Review: The marketing audit comes of age",
+      "href": "https://sloanreview.mit.edu/article/the-marketing-audit-comes-of-age"
+    },
+    {
+      "label": "Search Engine Land: How ad platforms count and report conversions differently",
+      "href": "https://searchengineland.com/how-ad-platforms-count-report-conversions-differently-482530"
+    }
+  ]
+}

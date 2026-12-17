@@ -1,0 +1,137 @@
+{
+  "readTime": "3 min read",
+  "lede": "Marketing asks for a number. Finance asks what it will return. The conversation goes better when the budget is built from the figures finance already trusts.",
+  "cover": "/images/blog/article/media-budget-finance-sign-off.webp",
+  "coverAlt": "A laptop with a blank screen on a desk next to printed charts",
+  "takeaways": [
+    "Start from margin and the profit target, not from last year’s spend.",
+    "Split the budget into three parts: proven, scaling and testing.",
+    "Give finance a range with assumptions, and rules for when the budget moves.",
+    "Agree the review rhythm before the first euro is spent."
+  ],
+  "sections": [
+    {
+      "title": "Why budgets get cut",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A media budget usually arrives at the finance team as last year’s figure plus a percentage, supported by platform reports that finance cannot reconcile with its own books. It is hard to approve a number you cannot check. So it gets trimmed, and the trimming is arbitrary because the request was."
+        },
+        {
+          "type": "p",
+          "text": "The alternative is to build the budget the way finance builds everything else: from revenue, margin and a target."
+        }
+      ]
+    },
+    {
+      "title": "Work back from margin",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Begin with what is left of each sale before marketing. If 45% of net revenue remains after product, delivery and payment costs, that 45% has to cover marketing, overhead and profit. Decide how much of it marketing may take."
+        },
+        {
+          "type": "formula",
+          "text": "Media budget = revenue target × share of revenue marketing may spend",
+          "note": "At a 10,000,000 target and a 20% share, the budget is 2,000,000 and the required efficiency is 5 of revenue per 1 spent."
+        },
+        {
+          "type": "p",
+          "text": "That last figure is the marketing efficiency ratio, total revenue divided by total marketing spend. It is the simplest contract between the two teams: finance can calculate it from its own systems, and marketing knows exactly what it must deliver."
+        }
+      ]
+    },
+    {
+      "title": "Three parts, three levels of proof",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Part",
+            "Share",
+            "What goes in",
+            "Evidence required"
+          ],
+          "rows": [
+            [
+              "Proven",
+              "About 70%",
+              "Campaigns with a stable track record",
+              "Twelve months of results"
+            ],
+            [
+              "Scaling",
+              "About 20%",
+              "Things that worked in tests",
+              "A test result and a spending cap"
+            ],
+            [
+              "Testing",
+              "About 10%",
+              "New channels, formats, audiences",
+              "A hypothesis and a stop rule"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The shares are a starting point, not a law. What matters is that each part is judged by its own standard. Proven spend is expected to hit the efficiency target. Testing spend is expected to produce answers, and some of those answers will be no."
+        }
+      ]
+    },
+    {
+      "title": "Present a range, not a promise",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A single forecast invites one question: what if it is wrong? Three scenarios answer it in advance. Show a cautious, an expected and a strong case, with the assumptions behind each written out: cost per click, conversion rate, average order, repeat rate."
+        },
+        {
+          "type": "p",
+          "text": "Finance teams are used to this format. It moves the discussion from whether the number is believable to which assumptions deserve a challenge, which is a far more useful argument to have."
+        }
+      ]
+    },
+    {
+      "title": "Rules for moving the budget",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "If efficiency stays above target for a full month, the next tranche of scaling budget is released.",
+            "If it falls below a floor for two consecutive weeks, spend on the weakest channel is paused and reviewed.",
+            "A test that reaches its spending cap without a result is stopped, not extended.",
+            "Any change above an agreed amount needs both marketing and finance to sign."
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "A budget finance will sign is one where it already knows what happens if things go wrong."
+        }
+      ]
+    },
+    {
+      "title": "The review",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Meet monthly with one page: efficiency against target, contribution after media, new-customer cost, and what was tested. Quarterly, revisit the split between the three parts. Keep the format identical every time. The value is in the comparison, and the comparison only works if the page does not change."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify: Marketing efficiency ratio",
+      "href": "https://www.shopify.com/blog/marketing-efficiency-ratio"
+    },
+    {
+      "label": "AdExchanger: Why you should know (and use) the marketing efficiency ratio metric",
+      "href": "https://www.adexchanger.com/adexplainer/why-you-should-know-and-use-the-marketing-efficiency-ratio-metric/"
+    },
+    {
+      "label": "Admetrics: Contribution margin for ecommerce",
+      "href": "https://www.admetrics.io/post/contribution-margin"
+    }
+  ]
+}

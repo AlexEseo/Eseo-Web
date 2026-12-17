@@ -41,7 +41,18 @@ const caseTitle = (slug) => {
   const item = site.caseResults.items.find((c) => c.slug === slug)
   return item ? `${item.title} — ESEO Marketing` : 'Case study — ESEO Marketing'
 }
+const articleTitle = (slug) => {
+  const post = site.insights.posts.find((p) => p.slug === slug)
+  return post ? `${post.title} — ESEO Marketing` : site.blog.metaTitle
+}
 const collections = [
+  {
+    base: '/insights',
+    name: 'article',
+    source: 'src/pages/Article.jsx',
+    loaders: import.meta.glob('../content/articles/*.json', { import: 'default' }),
+    title: articleTitle,
+  },
   {
     base: '/case-studies',
     name: 'caseStudy',
