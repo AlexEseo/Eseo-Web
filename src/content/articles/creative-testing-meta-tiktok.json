@@ -1,0 +1,135 @@
+{
+  "readTime": "4 min read",
+  "lede": "Most creative testing wastes money in one of two ways: tests too small to prove anything, or tests so large that the losers eat the budget. A simple structure avoids both.",
+  "cover": "/images/blog/article/creative-testing-meta-tiktok.webp",
+  "coverAlt": "A creator films himself with a phone mounted on a handheld stabiliser",
+  "takeaways": [
+    "Test ideas, not button colours. The biggest differences come from the concept and the first seconds.",
+    "Keep testing apart from the campaigns that carry your revenue, with a fixed share of budget.",
+    "Meta gives you weeks to learn. TikTok gives you days. Plan production for both.",
+    "Decide what counts as a win before the test starts."
+  ],
+  "sections": [
+    {
+      "title": "Why most tests teach nothing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The usual test looks like this: five new ads go into the main campaign, the platform picks one within a day, and the other four never get enough impressions to be judged. The team concludes that the favourite won. In fact it was simply chosen early."
+        },
+        {
+          "type": "p",
+          "text": "This is how delivery works on both platforms. Put several ads in one ad set and the system sends most of the money to whichever looks best after a small sample. That is good for efficiency and bad for learning. Jon Loomer, who has written about Meta advertising for more than a decade, describes creative testing there as an inexact science and separates the methods that surface a current favourite from the one that produces a true winner: a controlled A/B test where each person sees only one version."
+        }
+      ]
+    },
+    {
+      "title": "Test ideas first, details later",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A new headline on the same video rarely changes much. A different reason to buy often does. So the first round should compare concepts: the problem you open with, the proof you show, who is speaking. Only when a concept has won is it worth testing hooks, lengths and endings inside it."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Level",
+            "What changes",
+            "When to test it"
+          ],
+          "rows": [
+            [
+              "Concept",
+              "The angle: problem, proof, offer, who speaks",
+              "First, always"
+            ],
+            [
+              "Hook",
+              "The first two or three seconds",
+              "Once a concept has won"
+            ],
+            [
+              "Format",
+              "Length, edit, captions, ratio",
+              "When scaling the winner"
+            ],
+            [
+              "Detail",
+              "Button, colour, small copy changes",
+              "Rarely worth a test"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Two ways to run it",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "A controlled A/B test. The audience is split, nobody sees both versions, and the result is comparable. Use it when the answer will shape future production, for example founder-led video against studio product shots.",
+            "A testing campaign. New ads compete in the auction in a separate campaign with its own budget. It is faster and cheaper, and good for finding the best of a batch, but it tells you less about why."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Either way, keep the testing budget separate from the campaigns that bring in revenue. A fixed share, often around a tenth to a fifth of spend, means a bad batch costs a known amount and the main campaigns keep running on proven ads."
+        }
+      ]
+    },
+    {
+      "title": "Meta and TikTok keep different clocks",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On Meta a good ad can run for weeks before results fade. On TikTok the same thing happens in days. TikTok’s own help centre suggests refreshing creative at least every seven days, and its automated tools are built to pause videos that show fatigue within the first three to five days."
+        },
+        {
+          "type": "p",
+          "text": "That changes what you need from production more than what you need from media buying. A team that makes four polished videos a month can feed Meta. It cannot feed TikTok. There, variations of a winning idea, filmed simply and often, matter more than finish."
+        },
+        {
+          "type": "quote",
+          "text": "On Meta you are looking for the ad that lasts. On TikTok you are looking for the idea you can remake twenty times."
+        }
+      ]
+    },
+    {
+      "title": "Decide the rules before you start",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "One success measure per test, agreed in advance. Cost per purchase or per qualified lead, not clicks.",
+            "A minimum run. At least a full week, so weekdays and weekends are both included.",
+            "A spending cap per ad, after which it is judged or stopped.",
+            "What happens to the winner: where it goes and how much budget it gets."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Then write the result down, including the losers. A list of what did not work is the cheapest research a marketing team will ever own, and it is the first thing to disappear when nobody keeps it."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Jon Loomer: Creative testing with Meta advertising",
+      "href": "https://www.jonloomer.com/creative-testing-meta-advertising/"
+    },
+    {
+      "label": "TikTok Business Help Center: Creative best practices for performance ads",
+      "href": "https://ads.tiktok.com/resources/help/article/creative-best-practices"
+    },
+    {
+      "label": "TikTok Business Help Center: Smart Creative",
+      "href": "https://ads.tiktok.com/help/article?aid=9529"
+    },
+    {
+      "label": "Search Engine Land: TikTok ad creative has a shorter shelf life",
+      "href": "https://searchengineland.com/tiktok-ad-creative-short-shelf-life-472363"
+    }
+  ]
+}

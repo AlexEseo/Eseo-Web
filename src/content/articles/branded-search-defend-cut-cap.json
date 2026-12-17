@@ -1,0 +1,118 @@
+{
+  "readTime": "3 min read",
+  "lede": "Bidding on your own name produces the best-looking numbers in the account. Whether it produces any sales you would not have had is a separate question, and it can be tested.",
+  "cover": "/images/blog/article/branded-search-defend-cut-cap.webp",
+  "coverAlt": "Hands typing on a laptop keyboard",
+  "takeaways": [
+    "Brand campaigns look efficient because the people clicking were already looking for you.",
+    "A large experiment at eBay found brand ads added nothing measurable in the short term.",
+    "Your case may differ if competitors bid on your name. Test before deciding.",
+    "There are three answers: defend, cap or cut. Most brands land on cap."
+  ],
+  "sections": [
+    {
+      "title": "The best-looking campaign in the account",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Someone types your company name into a search engine. Your ad appears above your own organic listing. They click the ad, buy, and the campaign records a sale at a tiny cost. Multiply by thousands and brand search becomes the star of every report."
+        },
+        {
+          "type": "p",
+          "text": "The trouble is the starting point. That person had already decided to visit you. The ad did not find them. It stood in the doorway they were walking through."
+        }
+      ]
+    },
+    {
+      "title": "What eBay found",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The most cited evidence is a set of experiments run at eBay and published in the journal Econometrica in 2015. The company stopped buying ads on searches containing its own name on some search engines and watched what happened to traffic."
+        },
+        {
+          "type": "p",
+          "text": "Almost all of the clicks that had come through paid ads arrived through the free organic listing instead. The authors, Thomas Blake, Chris Nosko and Steven Tadelis, concluded that brand keyword ads had no measurable short-term benefit. In a wider test the company switched off paid search entirely in 68 US market areas for 60 days and again saw no measurable drop in sales."
+        },
+        {
+          "type": "quote",
+          "text": "For brand keywords, the free listing turned out to be an almost perfect substitute for the paid one."
+        }
+      ]
+    },
+    {
+      "title": "Why your result may differ",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "eBay was one of the best-known names on the internet, with nobody able to take the top spot from it. Three things can change the picture for a smaller brand."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Competitors bid on your name. If a rival’s ad sits above your organic listing, some visitors will take the detour.",
+            "Your organic result is weak. If the first screen shows resellers, review sites or an old page, the ad is doing real work.",
+            "The query is not purely brand. “Brand plus product” or “brand plus discount” searches behave more like ordinary shopping queries."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Defend, cap or cut",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Option",
+            "When it fits",
+            "How"
+          ],
+          "rows": [
+            [
+              "Defend",
+              "Competitors bid on your name and take clicks",
+              "Keep bidding, at the lowest position that holds the top"
+            ],
+            [
+              "Cap",
+              "No competitors, strong organic listing",
+              "Lower bids sharply and set a small daily limit"
+            ],
+            [
+              "Cut",
+              "Test shows no loss when ads are off",
+              "Pause, and re-check each quarter"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Whichever you choose, report brand and non-brand search separately. Mixed together, cheap brand clicks hide how the campaigns that actually find new customers are doing."
+        }
+      ]
+    },
+    {
+      "title": "How to test it",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pause brand ads in half of your regions for three to four weeks and compare total visits and sales, paid plus organic, with the other half. If the totals match, the ads were buying clicks you already owned. If they fall, you know roughly what the campaign is worth and can set its budget to match."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "NBER: Consumer heterogeneity and paid search effectiveness (Blake, Nosko, Tadelis)",
+      "href": "https://www.nber.org/papers/w20171"
+    },
+    {
+      "label": "CEPR: An experiment to estimate the effectiveness of branded search ads",
+      "href": "https://cepr.org/article/effectiveness-branded-search-ads"
+    },
+    {
+      "label": "Berkeley Haas: Study finds paid search ads don’t always pay off",
+      "href": "https://newsroom.haas.berkeley.edu/research/study-finds-paid-search-ads-dont-always-pay-4/"
+    }
+  ]
+}

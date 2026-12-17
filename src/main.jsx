@@ -20,6 +20,7 @@ const files = {
   contact: () => import('./pages/Contact.jsx'),
   success: () => import('./pages/Success.jsx'),
   blog: () => import('./pages/Blog.jsx'),
+  article: () => import('./pages/Article.jsx'),
   caseStudy: () => import('./pages/CaseStudy.jsx'),
   privacy: () => import('./pages/DocumentPage.jsx'),
   legal: () => import('./pages/DocumentPage.jsx'),

@@ -1,0 +1,128 @@
+{
+  "readTime": "3 min read",
+  "lede": "Blended CAC is the number most dashboards show. It mixes people you had to win with people who were coming back anyway, and the mix makes acquisition look cheaper than it is.",
+  "cover": "/images/blog/article/new-customer-cac-vs-blended-cac.webp",
+  "coverAlt": "Colleagues review printed reports spread across a table",
+  "takeaways": [
+    "Blended CAC divides spend by all customers. New-customer CAC divides it by first-time buyers only.",
+    "The larger your returning base, the more the blended number flatters you.",
+    "A widening gap between the two means growth is getting more expensive, even if the dashboard looks calm.",
+    "Report both, and set the limit for new-customer CAC from margin."
+  ],
+  "sections": [
+    {
+      "title": "Two numbers with one name",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Customer acquisition cost sounds like one thing. In practice two different calculations carry the name, and they can differ by a factor of two or three."
+        },
+        {
+          "type": "formula",
+          "text": "Blended CAC = total marketing spend ÷ all customers who bought",
+          "note": "Includes returning customers, who cost little or nothing to bring back."
+        },
+        {
+          "type": "formula",
+          "text": "New-customer CAC = total marketing spend ÷ first-time customers",
+          "note": "The cost of actually growing the customer base."
+        },
+        {
+          "type": "p",
+          "text": "Blended CAC is easy to compute, because it needs no distinction between new and returning buyers. That is also why it misleads."
+        }
+      ]
+    },
+    {
+      "title": "A month in numbers",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Take a retailer that spends 100,000 on marketing in a month and receives 4,000 orders. Of those, 2,500 come from existing customers who returned through email, a bookmark or by typing the brand name. The other 1,500 are first-time buyers."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Measure",
+            "Calculation",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Blended CAC",
+              "100,000 ÷ 4,000",
+              "25"
+            ],
+            [
+              "New-customer CAC",
+              "100,000 ÷ 1,500",
+              "67"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Both figures are correct. Only one of them describes what it costs to grow. If the first order leaves 40 after product and delivery costs, the blended figure says every sale is comfortably profitable, while each new customer in fact loses 27 on day one and has to buy again before the business sees a return."
+        }
+      ]
+    },
+    {
+      "title": "Why the gap grows",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A young company has few returning customers, so the two numbers sit close together. As the base grows, repeat orders pull blended CAC down by themselves. Meanwhile the easiest prospects have already been won and each additional new customer costs more."
+        },
+        {
+          "type": "p",
+          "text": "The dashboard shows a flat or falling blended CAC. Underneath, new-customer CAC is climbing. Teams that watch only the first number often discover the problem a year late, when growth stalls and nobody can say why."
+        },
+        {
+          "type": "quote",
+          "text": "Blended CAC tells you how the whole business is doing. New-customer CAC tells you what the next customer will cost."
+        }
+      ]
+    },
+    {
+      "title": "What to report",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "New-customer CAC by month, with the trend over twelve months.",
+            "Blended CAC next to it, so the gap is visible.",
+            "Share of revenue from new customers, to show whether growth is real or recycled.",
+            "Payback: how many months of margin it takes to recover the cost of a new customer."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The ceiling for new-customer CAC comes from margin. The finance firm Eightx frames it as the margin left on an order after product and fulfilment costs, multiplied by how many orders you are willing to wait for. A business with strong repeat purchase can afford to lose money on the first order. A business without it cannot."
+        }
+      ]
+    },
+    {
+      "title": "Where to get the split",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The split has to come from your own order or CRM data, by checking whether the customer has bought before. Ad platforms offer a new-customer label too, but they only recognise people they can match, so they overstate the share of new buyers. Use the platform number for steering campaigns and your own data for the report."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Eightx: Contribution margin and maximum allowable CAC",
+      "href": "https://eightx.co/contribution-margin"
+    },
+    {
+      "label": "Admetrics: Contribution margin for ecommerce",
+      "href": "https://www.admetrics.io/post/contribution-margin"
+    },
+    {
+      "label": "Search Engine Land: How ad platforms count and report conversions differently",
+      "href": "https://searchengineland.com/how-ad-platforms-count-report-conversions-differently-482530"
+    }
+  ]
+}

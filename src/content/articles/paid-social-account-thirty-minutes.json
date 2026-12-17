@@ -1,0 +1,155 @@
+{
+  "readTime": "4 min read",
+  "lede": "You do not need a week to understand a paid social account. Five views, in a fixed order, show whether the problem is structure, creative or signal.",
+  "cover": "/images/blog/article/paid-social-account-thirty-minutes.webp",
+  "coverAlt": "A person looks at an analytics dashboard on a laptop",
+  "takeaways": [
+    "Look at the account in the same order every time: spend, structure, creative, signal, audience.",
+    "Most accounts have one dominant problem. The aim of the first half hour is to name it.",
+    "Too many small campaigns and too few fresh ads are the two most common findings.",
+    "Write down three observations and one question. Do not start changing things yet."
+  ],
+  "sections": [
+    {
+      "title": "Why thirty minutes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A full audit takes days. But the first half hour decides where those days should go. Whether you are taking over an account, reviewing an agency or checking your own team’s work, the same five views give a reliable first reading."
+        },
+        {
+          "type": "p",
+          "text": "Set the date range to the last ninety days and compare with the ninety before. Shorter windows show noise. Longer ones hide recent changes."
+        }
+      ]
+    },
+    {
+      "title": "The five views",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Minutes",
+            "View",
+            "What you are looking for"
+          ],
+          "rows": [
+            [
+              "0–5",
+              "Spend by campaign",
+              "Where the money actually goes"
+            ],
+            [
+              "5–10",
+              "Structure",
+              "How many campaigns and ad sets share it"
+            ],
+            [
+              "10–20",
+              "Creative",
+              "How many ads carry the spend, and how old they are"
+            ],
+            [
+              "20–25",
+              "Signal",
+              "Which event campaigns optimise for"
+            ],
+            [
+              "25–30",
+              "Audience",
+              "New people or the same people again"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Spend and structure",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sort campaigns by spend. In most accounts three or four take 80% of the budget, and the long tail below them is clutter. Count the active campaigns and ad sets. If there are dozens, each with a small daily budget, none of them collects enough conversions in a week for the delivery system to learn from."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Healthy: a handful of campaigns, each with a clear job such as prospecting, retargeting or testing.",
+            "Warning: many near-identical ad sets split by small audience differences.",
+            "Warning: budgets changed every few days, which restarts learning each time."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Creative",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the ad-level view and sort by spend again. Note how many ads take most of the budget and when they were launched. Two findings come up again and again: one old ad carrying the whole account, or a constant stream of new ads none of which ever receives enough spend to be judged."
+        },
+        {
+          "type": "p",
+          "text": "Look at the ads themselves, not only the numbers. Are they different ideas or the same idea in five colours? An account can look busy and still be testing nothing."
+        },
+        {
+          "type": "quote",
+          "text": "If the best ad in the account is eight months old, the problem is not media buying."
+        }
+      ]
+    },
+    {
+      "title": "Signal",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Check what each campaign is optimising for. Campaigns set to clicks or page views will find people who click, not people who buy. The event should be as close to revenue as volume allows: purchase, qualified lead or subscription start."
+        },
+        {
+          "type": "p",
+          "text": "Then compare the platform’s conversion count with your own records for the same period. A gap is normal. A very large gap, or one that changed suddenly, points to a tracking fault: a duplicated event, a missing server-side connection, a consent setup that blocks more than it should."
+        }
+      ]
+    },
+    {
+      "title": "Audience",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Finally, look at how much spend goes to people who already know you. Retargeting and existing-customer audiences report excellent results because those people were likely to buy anyway. If they take more than about a fifth of spend, the account is harvesting demand, not creating it. Check frequency too: the same person seeing an ad ten times a week is waste."
+        }
+      ]
+    },
+    {
+      "title": "What to write down",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "The share of spend in the top three campaigns and top five ads.",
+            "The age of the best-performing ad.",
+            "The optimisation event and the gap to your own numbers.",
+            "One sentence naming the main problem: structure, creative or signal."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Resist the urge to fix things on the spot. The half hour produces a diagnosis and a list of questions for whoever runs the account. The changes come after that conversation."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Search Engine Journal: How to evaluate creative performance in Meta Ads",
+      "href": "https://www.searchenginejournal.com/how-to-evaluate-creative-performance-in-meta-ads/558741/"
+    },
+    {
+      "label": "Jon Loomer: Creative testing with Meta advertising",
+      "href": "https://www.jonloomer.com/creative-testing-meta-advertising/"
+    },
+    {
+      "label": "Search Engine Land: How ad platforms count and report conversions differently",
+      "href": "https://searchengineland.com/how-ad-platforms-count-report-conversions-differently-482530"
+    }
+  ]
+}

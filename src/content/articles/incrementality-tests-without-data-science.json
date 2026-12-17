@@ -1,0 +1,160 @@
+{
+  "readTime": "4 min read",
+  "lede": "An incrementality test answers the one question reports cannot: what would have happened without the advertising. You do not need a statistician to run a useful one. You need patience and a few rules.",
+  "cover": "/images/blog/article/incrementality-tests-without-data-science.webp",
+  "coverAlt": "Hands point at charts pinned to a whiteboard",
+  "takeaways": [
+    "The idea is simple: change the advertising in some places, leave it alone in others, compare.",
+    "Three designs cover most questions: switch off, switch on, turn up.",
+    "Most failed tests fail in the setup: regions that do not match, or too little time.",
+    "Aim for a decision, not a decimal place."
+  ],
+  "sections": [
+    {
+      "title": "The question reports cannot answer",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every attribution report shows sales that happened after an ad. None can show the sales that would have happened anyway. A returning customer who clicks a brand ad on the way to buying looks like a triumph for paid search, when the ad changed nothing."
+        },
+        {
+          "type": "p",
+          "text": "A controlled experiment is the only way to separate the two. One group of people keeps seeing the advertising. A similar group does not. The difference between them is what the advertising caused."
+        }
+      ]
+    },
+    {
+      "title": "Three designs",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google’s documentation for its own geo-experiment tooling names three basic interventions. Between them they cover nearly every question a marketing team is likely to ask."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Design",
+            "What you do",
+            "Question it answers"
+          ],
+          "rows": [
+            [
+              "Go-dark",
+              "Switch an existing campaign off in some regions",
+              "What would we lose without it?"
+            ],
+            [
+              "Holdback",
+              "Launch something new in some regions only",
+              "What does the new thing add?"
+            ],
+            [
+              "Heavy-up",
+              "Raise spend in some regions",
+              "What would more budget return?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The same documentation recommends comparing one test group with one control group as the default, because it concentrates the available data on a single comparison. Testing several things at once is possible but needs far more regions and budget to reach a clear result."
+        }
+      ]
+    },
+    {
+      "title": "Running a geo test by hand",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Pick the regions. Choose areas whose sales have moved together over the past year. Cities or postcode groups within one country work better than whole countries.",
+            "Split them into two groups of similar size and history. Check that the groups tracked each other closely in the months before the test.",
+            "Change one thing in the test group. Pause the channel, launch it or raise its budget. Leave everything else alone in both groups.",
+            "Run for at least three to four weeks, and longer if customers take a long time to decide.",
+            "Compare the change in sales between the groups against the difference they showed before the test."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "All of this can be done in a spreadsheet with weekly sales by region. The platforms’ location targeting does the rest."
+        }
+      ]
+    },
+    {
+      "title": "The on/off test",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you sell in only one region, alternate over time instead. Run the channel for two weeks, pause it for two, and repeat the cycle at least twice. It is cruder than a geo test, because weather, paydays and competitors change from week to week, but several cycles pointing the same way are hard to argue with."
+        }
+      ]
+    },
+    {
+      "title": "Where tests go wrong",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Mismatched regions. If the test group was already growing faster, the result is meaningless. The pre-test comparison is the most important step.",
+            "Spillover. People travel and deliveries cross borders. Leave gaps between test and control areas where you can.",
+            "Stopping early. Results in the first week swing wildly. Decide the length in advance and keep to it.",
+            "Changing other things. A promotion, a price change or a new campaign in the middle of the test ruins it.",
+            "Testing something too small. If a channel is 2% of spend, its effect will be lost in normal variation."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "An analyst at the agency Amsive makes the point that most failures in geo testing are structural and not analytical: the test was missing a clean period before it, or a clear threshold for what would count as a result."
+        }
+      ]
+    },
+    {
+      "title": "Reading the result",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Decide beforehand what answer would change your behaviour. “If turning this channel off costs less than 5% of sales, we cut it by half” is a decision rule. Then the test only has to tell you which side of the line you are on, and that needs far less precision than an exact figure."
+        },
+        {
+          "type": "quote",
+          "text": "You are not publishing a paper. You are deciding where next quarter’s budget goes."
+        },
+        {
+          "type": "p",
+          "text": "Be suspicious of the lift studies that ad platforms offer inside their own tools. They can be well designed, but the company selling the advertising is also marking the exam. Where the stakes are high, run your own."
+        }
+      ]
+    },
+    {
+      "title": "What to test first",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Start with the spend you trust least and that costs most: branded search, retargeting, and any channel where platform numbers look too good. These are also the places where a go-dark test is cheapest, because if the advertising was not doing much, switching it off costs little."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Meridian: Types of experiments",
+      "href": "https://developers.google.com/meridian/geox/types-of-experiments"
+    },
+    {
+      "label": "Amsive: Designing defensible geo holdout tests for incrementality measurement",
+      "href": "https://amsive.com/insights/data-intelligence/designing-defensible-geo-holdout-tests-for-incrementality-measurement"
+    },
+    {
+      "label": "Measured: Geo tests, concepts and overview",
+      "href": "https://support.measured.com/article/wxdipxvthy-geo-test-overview"
+    },
+    {
+      "label": "Search Engine Land: Attribution vs. incrementality: why you need both",
+      "href": "https://searchengineland.com/attribution-vs-incrementality-both-483741"
+    },
+    {
+      "label": "AdExchanger: Beware the platform incrementality trap",
+      "href": "https://www.adexchanger.com/commerce/beware-the-platform-incrementality-trap/"
+    }
+  ]
+}

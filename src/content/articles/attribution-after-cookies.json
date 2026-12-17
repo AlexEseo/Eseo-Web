@@ -1,0 +1,151 @@
+{
+  "readTime": "4 min read",
+  "lede": "For five years the industry prepared for the end of third-party cookies in Chrome. It never came. Attribution got harder anyway, and the reasons have little to do with Chrome.",
+  "cover": "/images/blog/article/attribution-after-cookies.webp",
+  "coverAlt": "A laptop on a sofa showing a dashboard with charts and a world map",
+  "takeaways": [
+    "Chrome kept third-party cookies. Safari, Firefox, consent banners and app privacy rules had already removed much of the signal.",
+    "Click-path attribution now describes only part of the journey. Treat it as a view, not a ledger.",
+    "Three things still hold up: your own first-party data, server-side signals and controlled experiments.",
+    "Finance numbers are the anchor. Everything else is checked against them."
+  ],
+  "sections": [
+    {
+      "title": "What actually happened to cookies",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google first said it would remove third-party cookies from Chrome in 2020 and postponed several times. In July 2024 it announced they would stay. In April 2025 the company went further: Anthony Chavez, the vice president in charge of its Privacy Sandbox, wrote that Chrome would keep its existing approach and would not even introduce the separate cookie prompt it had been planning."
+        },
+        {
+          "type": "p",
+          "text": "So the great switch-off was cancelled. That does not mean tracking went back to how it was. Safari and Firefox block third-party cookies by default. So does Chrome in Incognito mode. And a large part of the signal was lost in places that have nothing to do with browsers."
+        }
+      ]
+    },
+    {
+      "title": "Where the signal went",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Consent. In Europe a visitor who declines the banner is not tracked for advertising. In many markets that is a large share of traffic.",
+            "Apps. Since 2021 iPhone apps must ask permission to track across other companies’ apps and sites, and most people say no.",
+            "Browsers. Safari limits how long even first-party cookies set by scripts can live, so a return visit two weeks later often looks like a new person.",
+            "Devices. Someone sees an ad on a phone and buys on a laptop. Without a login, those are two strangers."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "None of this is new, and none of it was reversed by Google’s decision. The click path that reports show is a sample of reality, and nobody knows exactly how large a sample."
+        }
+      ]
+    },
+    {
+      "title": "What no longer holds up",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Multi-touch attribution promised a complete map of every step before a purchase. It depended on following one person across sites, sessions and devices. With the gaps above, the map has holes exactly where you need it: upper-funnel video, social, anything seen but not clicked."
+        },
+        {
+          "type": "p",
+          "text": "Platform dashboards fill the holes with modelled conversions, which are estimates of what the platform could not observe. They are useful inside one platform. They cannot be added up across platforms, and they will not match your order system."
+        }
+      ]
+    },
+    {
+      "title": "What still holds up",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Method",
+            "What it tells you",
+            "Limits"
+          ],
+          "rows": [
+            [
+              "First-party data",
+              "Who bought, how often, at what margin",
+              "Only people who became customers"
+            ],
+            [
+              "Server-side signals",
+              "More complete conversion data sent to platforms",
+              "Needs consent and engineering work"
+            ],
+            [
+              "Last-click in analytics",
+              "A consistent, comparable baseline",
+              "Ignores everything before the last click"
+            ],
+            [
+              "Experiments",
+              "What the advertising actually caused",
+              "Slower, one question at a time"
+            ],
+            [
+              "Finance totals",
+              "Revenue and spend that are not in dispute",
+              "Cannot split by channel"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "First-party data is the foundation: orders, accounts, CRM records. It is yours, it is consented, and it does not depend on any browser. Server-side tracking, such as conversion APIs offered by the large platforms, sends purchase events from your server instead of the visitor’s browser, which recovers part of what blockers and short-lived cookies lose."
+        },
+        {
+          "type": "p",
+          "text": "Experiments answer the question attribution cannot. Search Engine Land puts the difference plainly: attribution asks which touchpoints get credit for a sale, incrementality asks whether the marketing caused sales that would not have happened otherwise."
+        }
+      ]
+    },
+    {
+      "title": "A setup that works for most teams",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Finance revenue and total spend as the top line, reviewed monthly.",
+            "Last-click analytics as the daily working view, used for trends and not for truth.",
+            "Platform reporting for decisions inside each platform only.",
+            "Server-side conversion tracking on the main purchase or lead event.",
+            "Two to four experiments a year on the largest channels."
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "Stop asking which report is right. Ask what each one is able to see."
+        },
+        {
+          "type": "p",
+          "text": "This is less elegant than the single dashboard many teams were promised. It is also more honest, and it survives the next change a browser or a regulator makes."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Privacy Sandbox: Next steps for Privacy Sandbox and tracking protections in Chrome",
+      "href": "https://privacysandbox.google.com/blog/privacy-sandbox-next-steps"
+    },
+    {
+      "label": "IAPP: Google ends third-party cookie phaseout plans",
+      "href": "https://iapp.org/news/a/google-ends-third-party-cookie-phaseout-plans"
+    },
+    {
+      "label": "Search Engine Land: Attribution vs. incrementality: why you need both",
+      "href": "https://searchengineland.com/attribution-vs-incrementality-both-483741"
+    },
+    {
+      "label": "Search Engine Land: Why your Google Ads, GA4 and CRM numbers never match",
+      "href": "https://searchengineland.com/google-ads-ga4-crm-numbers-never-match-476978"
+    },
+    {
+      "label": "Haus: How to reconcile attribution across ad platforms",
+      "href": "https://haus.io/article/how-to-reconcile-attribution-across-ad-platforms"
+    }
+  ]
+}
