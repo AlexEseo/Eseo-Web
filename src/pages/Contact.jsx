@@ -2,8 +2,8 @@
 // Desktop (from 1024): two columns — on the left the heading and the contact details, on the right the
 // "Book an intro call" card. Phone and tablet: one column — heading, the card, then the contact details.
 // The time zone is left out everywhere (Figma comment). Texts: site.json → contact; form texts: site.json → form.
-// The page fills the screen: the content sits in the middle of the free height and the footer at the bottom (PageShell fill),
-// so a tall screen does not show the footer halfway down with empty space under it.
+// No footer (decided in review): the page fills the screen and the content sits in the middle of it (PageShell fill),
+// like the 404 and "Request received" pages. The menu in the header still leads everywhere.
 import { useEffect } from 'react'
 import site from '@/content/site.json'
 import { PageShell } from '@/components/layout/page-shell'
@@ -18,7 +18,7 @@ export default function Contact() {
   }, [text.metaTitle])
 
   return (
-    <PageShell fill>
+    <PageShell fill footer={false}>
       {() => (
         <section className="flex flex-1 flex-col justify-center px-5 pt-10 pb-16 md:px-10 md:py-24 lg:px-20">
           {/* Phone and tablet: the left column "dissolves" (contents) so its two parts can sit above and below the card. */}
