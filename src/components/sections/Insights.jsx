@@ -2,7 +2,8 @@
 // Figma Home → "Insights · blog slider". Sits after the FAQ and before the closing call to action.
 // Desktop: the button is on the right, level with the subtitle. Phone: the button is under the subtitle.
 // Bottom padding 144 on tablet and desktop (more air before the closing block, as in Figma).
-// "Read all" and the cards do nothing until the blog pages are built (src/lib/pages.js).
+// "Read all" leads to the blog page (/insights); the cards do nothing until the post pages are built (src/lib/pages.js).
+// The slider shows the newest posts (insights.sliderCount) of the one blog list; the blog page shows them all.
 // Props: text (site.insights from site.json).
 import { Reveal } from '@/components/motion/reveal'
 import { LinkButton } from '@/components/ui/link-button'
@@ -21,7 +22,7 @@ function Insights({ text }) {
         </Reveal>
         <Reveal>
           <PostSlider
-            posts={text.posts}
+            posts={text.posts.slice(0, text.sliderCount)}
             labels={text}
             more={{ title: text.moreTitle, button: text.readAll }}
             postHref={(post) => pageHref('/insights', post.slug)}

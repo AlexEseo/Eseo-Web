@@ -638,8 +638,132 @@
         "author": "Daniel Reed",
         "cover": "/images/blog/attribution-after-cookies.webp",
         "coverAlt": "A laptop on a sofa showing a dashboard with charts and a world map"
+      },
+      {
+        "slug": "new-customer-cac-vs-blended-cac",
+        "title": "New-customer CAC vs blended CAC: why the gap matters",
+        "excerpt": "How returning buyers flatter the average and what to show instead.",
+        "date": "11 Nov 2026",
+        "cover": "/images/blog/new-customer-cac-vs-blended-cac.webp",
+        "coverAlt": "Colleagues review printed reports spread across a table"
+      },
+      {
+        "slug": "media-budget-finance-sign-off",
+        "title": "How to set a media budget finance will sign off",
+        "excerpt": "Start from contribution targets, then work back to spend by channel.",
+        "date": "4 Nov 2026",
+        "cover": "/images/blog/media-budget-finance-sign-off.webp",
+        "coverAlt": "A laptop with a blank screen on a desk next to printed charts"
+      },
+      {
+        "slug": "incrementality-tests-without-data-science",
+        "title": "Incrementality tests for teams without a data science department",
+        "excerpt": "Geo holdouts and on/off tests you can run with the tools you already have.",
+        "date": "28 Oct 2026",
+        "cover": "/images/blog/incrementality-tests-without-data-science.webp",
+        "coverAlt": "Hands point at charts pinned to a whiteboard"
+      },
+      {
+        "slug": "branded-search-defend-cut-cap",
+        "title": "Branded search: defend it, cut it or cap it",
+        "excerpt": "How to measure what branded campaigns really add before changing the bid.",
+        "date": "21 Oct 2026",
+        "cover": "/images/blog/branded-search-defend-cut-cap.webp",
+        "coverAlt": "Hands typing on a laptop keyboard"
+      },
+      {
+        "slug": "questions-before-signing-an-agency",
+        "title": "What to ask an agency before you sign",
+        "excerpt": "Seven questions about ownership, reporting and who actually works on the account.",
+        "date": "14 Oct 2026",
+        "cover": "/images/blog/questions-before-signing-an-agency.webp",
+        "coverAlt": "Two people shake hands over a desk with documents"
+      },
+      {
+        "slug": "landing-pages-lift-conversion",
+        "title": "Landing pages that lift conversion without a redesign",
+        "excerpt": "Message match, load time and form length, tested in that order.",
+        "date": "7 Oct 2026",
+        "cover": "/images/blog/landing-pages-lift-conversion.webp",
+        "coverAlt": "A page wireframe sketched in a notebook next to a phone"
+      },
+      {
+        "slug": "paid-social-account-thirty-minutes",
+        "title": "Reading a paid social account in thirty minutes",
+        "excerpt": "The five views that show whether structure, creative or signal is the problem.",
+        "date": "30 Sep 2026",
+        "cover": "/images/blog/paid-social-account-thirty-minutes.webp",
+        "coverAlt": "A person looks at an analytics dashboard on a laptop"
+      },
+      {
+        "slug": "product-feeds-growth-lever",
+        "title": "Product feeds as a growth lever in e-commerce",
+        "excerpt": "Titles, margins and custom labels that change what the algorithm buys.",
+        "date": "23 Sep 2026",
+        "cover": "/images/blog/product-feeds-growth-lever.webp",
+        "coverAlt": "A person packs a parcel next to an open laptop"
+      },
+      {
+        "slug": "subscription-apps-retention-not-installs",
+        "title": "Subscription apps: optimising for retention, not installs",
+        "excerpt": "Which events to send back to the platforms and when to send them.",
+        "date": "16 Sep 2026",
+        "cover": "/images/blog/subscription-apps-retention-not-installs.webp",
+        "coverAlt": "A woman films a dancer with her phone"
+      },
+      {
+        "slug": "local-seo-multi-location-brands",
+        "title": "Local SEO for multi-location brands",
+        "excerpt": "Location pages, profiles and reviews handled as one system.",
+        "date": "9 Sep 2026",
+        "cover": "/images/blog/local-seo-multi-location-brands.webp",
+        "coverAlt": "The front of a small shop on a street"
+      },
+      {
+        "slug": "quarterly-budget-reallocation",
+        "title": "Quarterly budget reallocation: a simple routine",
+        "excerpt": "A one-page review that moves money only when the evidence supports it.",
+        "date": "2 Sep 2026",
+        "cover": "/images/blog/quarterly-budget-reallocation.webp",
+        "coverAlt": "A laptop showing bar and pie charts next to a tablet"
+      },
+      {
+        "slug": "reporting-mer-weekly",
+        "title": "Reporting MER weekly without overreacting",
+        "excerpt": "Bands, trailing averages and when a dip is just noise.",
+        "date": "26 Aug 2026",
+        "cover": "/images/blog/reporting-mer-weekly.webp",
+        "coverAlt": "A laptop screen showing a line chart"
+      },
+      {
+        "slug": "scaling-tiktok-after-first-winner",
+        "title": "Scaling TikTok after the first winning creative",
+        "excerpt": "How to brief variations and keep costs stable as spend grows.",
+        "date": "19 Aug 2026",
+        "cover": "/images/blog/scaling-tiktok-after-first-winner.webp",
+        "coverAlt": "A person films with a phone mounted on a tripod"
+      },
+      {
+        "slug": "forecasting-growth-with-scenarios",
+        "title": "Forecasting growth with scenarios instead of promises",
+        "excerpt": "Three cases, the assumptions behind each and how to present them.",
+        "date": "12 Aug 2026",
+        "cover": "/images/blog/forecasting-growth-with-scenarios.webp",
+        "coverAlt": "A man presents charts on a whiteboard"
       }
-    ]
+    ],
+    "sliderCount": 6
+  },
+  "blog": {
+    "metaTitle": "Blog — ESEO Marketing",
+    "label": "Our blog",
+    "title": "Notes on\naccountable growth.",
+    "description": "Short reads on measurement, media and unit economics for marketing and finance leads.",
+    "moreTitle": "More articles",
+    "loadMore": "Load more",
+    "showing": "Showing {shown} of {total} articles",
+    "firstCount": 9,
+    "step": 9
   },
   "closing": {
     "label": "Let’s find your next move",

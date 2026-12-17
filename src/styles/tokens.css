@@ -194,6 +194,8 @@
   /* Case study cover photo: 1120 × 440 on desktop (Figma); taller on phones so the photo is not a thin strip → aspect-case-cover */
   --aspect-case-cover: 1120 / 440;
   --aspect-case-cover-sm: 4 / 3;
+  /* Blog page: the big first card's photo on tablets, Figma 740 × 462 → aspect-post-featured */
+  --aspect-post-featured: 740 / 462;
 
   /* 404 and "Request received" pages: full screen height minus the header → min-h-not-found */
   --spacing-not-found: calc(100svh - var(--spacing-header));
@@ -221,6 +223,13 @@
   --spacing-post-card-sm: 18.75rem;
   --spacing-slide-half: calc((100% - 1.25rem) / 2);
   --spacing-slide-third: calc((100% - 2.5rem) / 3);
+  /* Blog page (Figma "Blog · index"): list row cover 176×112 (phone 104×80) → w-post-thumb / h-post-thumb;
+     date column 200 wide on tablet and desktop → w-post-date. */
+  --spacing-post-thumb: 6.5rem;
+  --spacing-post-thumb-h: 5rem;
+  --spacing-post-thumb-md: 11rem;
+  --spacing-post-thumb-h-md: 7rem;
+  --spacing-post-date: 12.5rem;
   /* Case studies slider edge fade: cards fade out in the section side padding instead of being cut off.
      Fade width = section side padding (20 phone, 40 tablet, 80 desktop) → [mask-image:var(--mask-slider-fade)] */
   --slider-fade: 1.25rem;
