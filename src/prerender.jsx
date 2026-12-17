@@ -4,16 +4,22 @@ import { renderToString } from 'react-dom/server'
 import { Root } from './Root.jsx'
 import App from './App.jsx'
 import About from './pages/About.jsx'
+import Contact from './pages/Contact.jsx'
+import Success from './pages/Success.jsx'
 import DocumentPage from './pages/DocumentPage.jsx'
-import { setPath } from './lib/pages'
+import { allPages, setPath } from './lib/pages'
 import { readTokensFrom } from './lib/motion-tokens'
 import tokens from './styles/tokens.css?raw'
 
-const views = { home: App, about: About, privacy: DocumentPage, legal: DocumentPage }
+const views = { home: App, about: About, contact: Contact, success: Success, privacy: DocumentPage, legal: DocumentPage }
 
-// name: page name from src/lib/pages.js; path: its address, e.g. "/about" (the menu highlights the open page by it).
-export function render(name, path) {
-  setPath(path)
+// The list of pages, for scripts/prerender.mjs (it makes one HTML file per page).
+export { allPages }
+
+// page: one entry of allPages(). Returns the finished page as HTML text.
+export async function render(page) {
+  setPath(page.path)
   readTokensFrom(tokens)
-  return renderToString(<Root name={name} View={views[name]} />)
+  const data = await page.load?.()
+  return renderToString(<Root name={page.name} View={views[page.name]} data={data} />)
 }

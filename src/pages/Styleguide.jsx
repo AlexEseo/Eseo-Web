@@ -46,6 +46,8 @@ import site from '@/content/site.json'
 import { Header } from '@/components/sections/Header'
 import { Footer } from '@/components/sections/Footer'
 import { LetsTalk } from '@/components/sections/LetsTalk'
+import { CallRequest } from '@/components/sections/CallRequest'
+import { StatusScreen } from '@/components/sections/StatusScreen'
 import IconSeo12 from '@/components/icons/IconSeo12'
 import IconTarget from '@/components/icons/IconTarget'
 import IconPercent from '@/components/icons/IconPercent'
@@ -726,6 +728,22 @@ export default function Styleguide() {
           Форма пока не отправляется: кнопка проверяет имя и почту и показывает экран «спасибо». Кнопка «Let’s talk» в шапке выше тоже открывает форму.
         </p>
         <LetsTalkDemo />
+      </Section>
+
+      <Section title="Call request form · попробовать (Contact page)">
+        <div className="max-w-(--container-modal)">
+          <CallRequest text={site.contact.card} form={site.form} send={false} />
+        </div>
+      </Section>
+
+      <Section title="Status screen (404 · Request received)">
+        <div className="overflow-hidden rounded-20 border border-gray-200">
+          <StatusScreen code={site.success.code} label={site.success.label} title={site.success.title} body={site.success.body} footnote="Questions? Write to info@eseoads.com">
+            <Button variant="primary" size="l">
+              {site.success.home}
+            </Button>
+          </StatusScreen>
+        </div>
       </Section>
 
       <Section title="Motion · анимации">
